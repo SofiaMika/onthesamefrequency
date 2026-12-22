@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1110" height="145" viewBox="0 0 1110 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-34.2" y="-34.2" width="1178.4" height="213.4"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(17.1px);clip-path:url(#bgblur_0_0_76_clip_path);height:100%;width:100%"></div></foreignObject><path id="Vector 12" data-figma-bg-blur-radius="34.2" d="M1057.01 0L0 145H1110V0H1057.01Z" fill="url(#paint0_linear_0_76)" fill-opacity="0.2"/>
+<defs>
+<clipPath id="bgblur_0_0_76_clip_path" transform="translate(34.2 34.2)"><path d="M1057.01 0L0 145H1110V0H1057.01Z"/>
+</clipPath><linearGradient id="paint0_linear_0_76" x1="12.1876" y1="145" x2="1110.71" y2="102.051" gradientUnits="userSpaceOnUse">
+<stop stop-color="#121212"/>
+<stop offset="0.399038" stop-color="#121212"/>
+<stop offset="0.734091" stop-color="#22113C"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,1558 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121212">
+  <meta name="description" content="Находи друзей по музыкальному вкусу и открывай новые треки.">
+  <title>На одной частоте</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg"> 
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="page" id="top">
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <img src="assets/brand-wave.svg" alt="" width="172" height="58">
+        <span>На одной<br>частоте</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#features">Возможности</a>
+        <a href="#about">О сервисе</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section hero" aria-labelledby="hero-title">
+        <div class="artwork artwork--desktop" aria-hidden="true">
+          <div class="art-layer hero-portrait" style="height: calc(1073 * var(--u)); left: calc(67.86% + calc(1.36 * var(--u))); top: calc(53 * var(--u)); width: calc(1001 * var(--u)); translate: -50% 0">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/hero-portrait.png">
+          </div>
+          <div class="art-layer hero-shadow" style="background-color: #121212; filter: blur(calc(44.6 * var(--u))); height: calc(151 * var(--u)); left: calc(50% - calc(7.5 * var(--u))); top: calc(1026 * var(--u)); width: calc(1387 * var(--u)); translate: -50% 0"></div>
+          <div class="art-layer hero-edge" style="height: calc(145 * var(--u)); left: calc(64.29% - calc(20.71 * var(--u))); top: calc(982 * var(--u)); width: calc(1110 * var(--u)); translate: -50% 0">
+            <img class="art-image art-fill" alt="" src="assets/hero-edge.svg">
+          </div>
+        </div>
+        <div class="artwork artwork--mobile" aria-hidden="true">
+          <div class="art-layer hero-portrait" style="height: calc(343 * var(--u)); left: calc(50% - calc(8.5 * var(--u))); top: calc(234 * var(--u)); width: calc(319 * var(--u)); translate: -50% 0">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/hero-portrait.png">
+          </div>
+          <div class="art-layer hero-shadow" style="background-color: #121212; filter: blur(calc(10.399 * var(--u))); height: calc(35.209 * var(--u)); left: calc(50% - calc(14.3 * var(--u))); top: calc(556.180 * var(--u)); width: calc(323.409 * var(--u)); translate: -50% 0"></div>
+          <div class="art-layer hero-edge" style="height: calc(33.81 * var(--u)); left: calc(50% + calc(30.59 * var(--u))); top: calc(545.920 * var(--u)); width: calc(258.82 * var(--u)); translate: -50% 0">
+            <img class="art-image art-fill" alt="" src="assets/hero-edge-mobile.svg">
+          </div>
+        </div>
+        <div class="section-copy">
+          <h1 id="hero-title">Найди музыку,<br>найди своих</h1>
+          <p>Открывай новые треки в любимом жанре,<br class="desktop-break"> общаясь с людьми с похожим вкусом.<br>Вдохновляйся и вдохновляй других!</p>
+          <a class="button hero-button" href="#compatibility">Начать путешествие</a>
+        </div>
+      </section>
+
+      <section class="section intro" id="about" aria-labelledby="intro-title">
+        <div class="section-copy">
+          <h2 id="intro-title">Хочется новой музыки, а стандартные стриминги предлагают одно и тоже,<br><span class="desktop-words">и ИИ треки</span> — <span class="desktop-words">а </span>мы решили эту проблему!</h2>
+          <p>Порой лучшие музыкальные открытия приходят от друзей, но не всегда знаешь, у кого спросить.<span class="desktop-break"><br><br></span> Листай дальше, чтобы узнать, что мы предлагаем!</p>
+        </div>
+        <div class="artwork artwork--desktop" aria-hidden="true">
+          <div class="art-layer" style="display: flex; height: calc(401.522 * var(--u)); align-items: center; justify-content: center; left: calc(78.57% - calc(41.32 * var(--u))); top: calc(24 * var(--u)); width: calc(358.223 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 16.9deg">
+              <div style="background-color: #663c87; height: calc(337 * var(--u)); overflow: clip; position: relative; border-radius: calc(15 * var(--u)); width: calc(271.993 * var(--u))">
+                <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(-40.58 * var(--u)); height: calc(345.379 * var(--u)); width: calc(345.379 * var(--u)); top: calc(-7.73 * var(--u))">
+                  <div style="flex: none; rotate: -0.9deg">
+                    <div style="position: relative; height: calc(340.066 * var(--u)); width: calc(340.066 * var(--u))">
+                      <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/intro-album-maya.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="art-layer" style="display: flex; height: calc(401.522 * var(--u)); align-items: center; justify-content: center; left: calc(85.71% - calc(52.17 * var(--u))); top: calc(258 * var(--u)); width: calc(358.223 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 16.9deg">
+              <div style="background-color: #663c87; height: calc(337 * var(--u)); overflow: clip; position: relative; border-radius: calc(15 * var(--u)); width: calc(271.993 * var(--u))">
+                <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(-5.01 * var(--u)); height: calc(341.739 * var(--u)); width: calc(341.739 * var(--u)); top: calc(-3.78 * var(--u))">
+                  <div style="flex: none; rotate: -0.9deg">
+                    <div style="position: relative; height: calc(336.482 * var(--u)); width: calc(336.482 * var(--u))">
+                      <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/intro-album-arctic-monkeys.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="art-layer" style="display: flex; height: calc(401.522 * var(--u)); align-items: center; justify-content: center; left: calc(67.86% - calc(2.03 * var(--u))); top: calc(461 * var(--u)); width: calc(358.223 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 16.9deg">
+              <div style="background-color: #000; height: calc(337 * var(--u)); overflow: clip; position: relative; border-radius: calc(15 * var(--u)); width: calc(271.993 * var(--u))">
+                <div class="art-layer" style="display: flex; height: calc(301.319 * var(--u)); align-items: center; justify-content: center; left: calc(-8.74 * var(--u)); top: calc(21.72 * var(--u)); width: calc(297.228 * var(--u))">
+                  <div style="flex: none; rotate: -0.48deg">
+                    <div style="height: calc(298.849 * var(--u)); position: relative; width: calc(294.723 * var(--u))">
+                      <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/intro-album-am.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="artwork artwork--mobile" aria-hidden="true">
+          <div class="art-layer" style="display: flex; height: calc(85.782 * var(--u)); align-items: center; justify-content: center; left: calc(50% + calc(92.45 * var(--u))); top: calc(84 * var(--u)); width: calc(75.611 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 14.44deg">
+              <div style="background-color: #663c87; height: calc(73.336 * var(--u)); overflow: clip; position: relative; border-radius: calc(3.264 * var(--u)); width: calc(59.189 * var(--u))">
+                <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(-8.83 * var(--u)); height: calc(75.159 * var(--u)); width: calc(75.159 * var(--u)); top: calc(-1.68 * var(--u))">
+                  <div style="flex: none; rotate: -0.9deg">
+                    <div style="position: relative; height: calc(74.003 * var(--u)); width: calc(74.003 * var(--u))">
+                      <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/intro-album-maya.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="art-layer" style="display: flex; height: calc(85.782 * var(--u)); align-items: center; justify-content: center; left: calc(50% + calc(101.49 * var(--u))); top: calc(154.680 * var(--u)); width: calc(75.611 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 14.44deg">
+              <div style="background-color: #663c87; height: calc(73.336 * var(--u)); overflow: clip; position: relative; border-radius: calc(3.264 * var(--u)); width: calc(59.189 * var(--u))">
+                <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(-1.09 * var(--u)); height: calc(74.367 * var(--u)); width: calc(74.367 * var(--u)); top: calc(-0.82 * var(--u))">
+                  <div style="flex: none; rotate: -0.9deg">
+                    <div style="position: relative; height: calc(73.223 * var(--u)); width: calc(73.223 * var(--u))">
+                      <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/intro-album-arctic-monkeys.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="art-layer" style="display: flex; height: calc(85.782 * var(--u)); align-items: center; justify-content: center; left: calc(50% + calc(58.81 * var(--u))); top: calc(209.560 * var(--u)); width: calc(75.611 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 14.44deg">
+              <div style="background-color: #000; height: calc(73.336 * var(--u)); overflow: clip; position: relative; border-radius: calc(3.264 * var(--u)); width: calc(59.189 * var(--u))">
+                <div class="art-layer" style="display: flex; height: calc(65.571 * var(--u)); align-items: center; justify-content: center; left: calc(-1.9 * var(--u)); top: calc(4.73 * var(--u)); width: calc(64.681 * var(--u))">
+                  <div style="flex: none; rotate: -0.48deg">
+                    <div style="height: calc(65.034 * var(--u)); position: relative; width: calc(64.136 * var(--u))">
+                      <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/intro-album-am.png">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section compatibility" id="compatibility" aria-labelledby="compatibility-title">
+        <div class="section-copy">
+          <h2 id="compatibility-title">Проверь свою совместимость по музыкальному вкусу!</h2>
+          <p>Узнай, насколько твой плейлист совпадает с подборками других пользователей, находи друзей и делитесь музыкой вместе! Вставь ссылку с музыкального сервиса <br class="mobile-break">и узнай, с кем у тебя совпадает вкус.</p>
+        </div>
+        <div class="artwork artwork--desktop" role="img" aria-label="Пример совместимости Ники и Олега. 87% совпадения. Поп, инди, рок. Linkin Park, Lil Peep, Radiohead.">
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(32 * var(--u)); line-height: normal; left: calc(57.14% - calc(64.86 * var(--u))); font-size: calc(28 * var(--u)); top: calc(472 * var(--u)); width: calc(142 * var(--u))">
+            Radiohead
+          </p>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(32 * var(--u)); line-height: normal; left: calc(32.14% - calc(72.86 * var(--u))); font-size: calc(28 * var(--u)); top: calc(520 * var(--u)); width: calc(146 * var(--u))">
+            Linkin park
+          </p>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; line-height: normal; left: calc(14.29% - calc(39.71 * var(--u))); font-size: calc(28 * var(--u)); top: calc(870 * var(--u)); white-space: nowrap">
+            @ника!
+          </p>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; line-height: normal; left: calc(78.57% - calc(54.43 * var(--u))); font-size: calc(28 * var(--u)); top: calc(790 * var(--u)); white-space: nowrap">
+            @олег
+          </p>
+          <p class="art-layer" style="font-family: var(--display-font); font-weight: 900; line-height: 1.1; left: calc(50% - calc(67 * var(--u))); font-size: calc(35 * var(--u)); top: calc(552 * var(--u)); white-space: nowrap">
+            87%
+          </p>
+          <div class="art-layer" style="display: flex; flex-direction: column; font-weight: 600; height: calc(30 * var(--u)); justify-content: center; line-height: 0; left: calc(50% - calc(113 * var(--u))); font-size: calc(30 * var(--u)); top: calc(604 * var(--u)); width: calc(180 * var(--u)); translate: 0 -50%">
+            <p style="line-height: 1.94">совпадение</p>
+          </div>
+          <div class="art-layer" style="display: flex; height: calc(706.955 * var(--u)); align-items: center; justify-content: center; left: calc(46.43% + calc(10.35 * var(--u))); top: calc(309.230 * var(--u)); width: calc(1251.853 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 10.06deg">
+              <div style="height: calc(508.415 * var(--u)); position: relative; width: calc(1181.197 * var(--u))">
+                <div class="art-layer" style="inset: -0.74% -0.34% 0 0">
+                  <img class="art-image" style="width: 100%; height: 100%" alt="" src="assets/compatibility-wave.svg">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="art-layer" style="left: calc(78.57% - calc(39.43 * var(--u))); overflow: clip; border-radius: calc(1071.385 * var(--u)); height: calc(408 * var(--u)); width: calc(408 * var(--u)); top: calc(360 * var(--u)); translate: -50% 0">
+            <div class="art-layer" style="left: 0; height: calc(421.878 * var(--u)); width: calc(421.878 * var(--u)); top: calc(15.27 * var(--u))">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/avatar-oleg.png">
+            </div>
+          </div>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; line-height: normal; left: calc(39.29% - calc(18.71 * var(--u))); font-size: calc(29 * var(--u)); top: calc(427 * var(--u)); white-space: nowrap">
+            Lil Peep
+          </p>
+          <div class="art-layer" style="left: calc(14.29% + calc(41.29 * var(--u))); overflow: clip; border-radius: calc(970 * var(--u)); height: calc(388 * var(--u)); width: calc(388 * var(--u)); top: calc(450 * var(--u)); translate: -50% 0">
+            <div class="art-layer" style="left: calc(8.65 * var(--u)); height: calc(372.134 * var(--u)); width: calc(372.134 * var(--u)); top: calc(15.87 * var(--u))">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/avatar-nika.png">
+            </div>
+          </div>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(32 * var(--u)); line-height: normal; left: calc(57.14% - calc(40.86 * var(--u))); font-size: calc(28 * var(--u)); top: calc(755 * var(--u)); width: calc(75 * var(--u))">Инди</p>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; line-height: normal; left: calc(39.29% - calc(27.71 * var(--u))); font-size: calc(28 * var(--u)); top: calc(752 * var(--u)); white-space: nowrap">
+            Поп
+          </p>
+          <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(31 * var(--u)); justify-content: center; line-height: 0; left: calc(46.43% - calc(5.57 * var(--u))); font-size: calc(28 * var(--u)); top: calc(771.500 * var(--u)); width: calc(49 * var(--u)); translate: 0 -50%">
+            <p style="line-height: normal">Рок</p>
+          </div>
+        </div>
+        <div class="artwork artwork--mobile" role="img" aria-label="Пример совместимости Ники и Олега. 87% совпадения. Поп, инди, рок. Linkin Park, Lil Peep, Radiohead.">
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(15.44 * var(--u)); line-height: normal; left: calc(50% + calc(42.55 * var(--u))); font-size: calc(13.51 * var(--u)); top: calc(272.710 * var(--u)); width: calc(68.513 * var(--u))">
+            Radiohead
+          </p>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(15.44 * var(--u)); line-height: normal; left: calc(50% - calc(135 * var(--u))); font-size: calc(13.51 * var(--u)); top: calc(295.870 * var(--u)); width: calc(70.443 * var(--u))">
+            Linkin park
+          </p>
+          <p class="art-layer" style="font-family: var(--display-font); font-weight: 900; line-height: 1.1; left: calc(50% - calc(34.17 * var(--u))); font-size: calc(16.887 * var(--u)); top: calc(321 * var(--u)); width: calc(44.528 * var(--u))">
+            87%
+          </p>
+          <div class="art-layer" style="display: flex; flex-direction: column; font-weight: 600; height: calc(14.475 * var(--u)); justify-content: center; line-height: 0; left: calc(50% - calc(57 * var(--u))); font-size: calc(14.475 * var(--u)); top: calc(346.090 * var(--u)); width: calc(89.331 * var(--u)); translate: 0 -50%">
+            <p style="line-height: 1.94">совпадение</p>
+          </div>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; line-height: normal; left: calc(50% - calc(59.25 * var(--u))); font-size: calc(13.992 * var(--u)); top: calc(251 * var(--u)); white-space: nowrap">
+            Lil Peep
+          </p>
+          <div class="art-layer" style="display: flex; height: calc(161.849 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(4.73 * var(--u))); top: calc(310.910 * var(--u)); width: calc(286.597 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 10.06deg">
+              <div style="height: calc(116.395 * var(--u)); position: relative; width: calc(270.421 * var(--u))">
+                <div class="art-layer" style="inset: -0.74% -0.34% 0 0">
+                  <img class="art-image" style="width: 100%; height: 100%" alt="" src="assets/compatibility-wave-mobile.svg">
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="art-layer" style="left: calc(50% - calc(102.71 * var(--u))); overflow: clip; border-radius: calc(281.445 * var(--u)); height: calc(112.578 * var(--u)); width: calc(112.578 * var(--u)); top: calc(321 * var(--u)); translate: -50% 0">
+            <div class="art-layer" style="left: calc(2.51 * var(--u)); height: calc(97.14 * var(--u)); width: calc(97.14 * var(--u)); top: calc(13.75 * var(--u))">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/avatar-nika.png">
+            </div>
+          </div>
+          <div class="art-layer" style="left: calc(50% + calc(96 * var(--u))); overflow: clip; border-radius: calc(325.617 * var(--u)); height: calc(124 * var(--u)); width: calc(124 * var(--u)); top: calc(280 * var(--u)); translate: -50% 0">
+            <div class="art-layer" style="left: 0; height: calc(109.623 * var(--u)); width: calc(109.623 * var(--u)); top: calc(18.37 * var(--u))">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/avatar-oleg.png">
+            </div>
+          </div>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; line-height: normal; left: calc(50% - calc(135 * var(--u))); font-size: calc(13.51 * var(--u)); top: calc(434 * var(--u)); white-space: nowrap">
+            @ника!
+          </p>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; line-height: normal; left: calc(50% + calc(85 * var(--u))); font-size: calc(13.51 * var(--u)); top: calc(414 * var(--u)); white-space: nowrap">
+            @олег
+          </p>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(13 * var(--u)); line-height: normal; left: calc(50% - calc(22 * var(--u))); font-size: calc(14 * var(--u)); top: calc(425 * var(--u)); width: calc(41 * var(--u))">Инди</p>
+          <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; line-height: normal; left: calc(50% - calc(51 * var(--u))); font-size: calc(14 * var(--u)); top: calc(407 * var(--u)); width: calc(39 * var(--u))">
+            Поп
+          </p>
+          <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(13 * var(--u)); justify-content: center; line-height: 0; left: calc(50% + calc(16 * var(--u))); font-size: calc(14 * var(--u)); top: calc(413.500 * var(--u)); width: calc(27 * var(--u)); translate: 0 -50%">
+            <p style="line-height: normal">Рок</p>
+          </div>
+        </div>
+        <button class="button compatibility-button" type="button" data-open-compatibility>Проверить совместимость</button>
+      </section>
+
+      <section class="section albums" aria-label="Плейлисты пользователей с похожим вкусом">
+        <div class="album-art album-art--desktop" aria-hidden="true">
+          <div class="album-stage">
+            <div class="art-layer album-cover" style="height: calc(208.235 * var(--u)); left: calc(595 * var(--u)); top: calc(130 * var(--u)); width: calc(210.624 * var(--u)); --i: 0">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-37.png">
+            </div>
+            <div class="art-layer album-cover" style="display: flex; align-items: center; justify-content: center; left: calc(595.79 * var(--u)); height: calc(210.434 * var(--u)); width: calc(210.434 * var(--u)); top: calc(412.53 * var(--u)); --i: 1">
+              <div style="flex: none; rotate: -0.15deg">
+                <div style="position: relative; height: calc(209.889 * var(--u)); width: calc(209.889 * var(--u))">
+                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-39.png">
+                </div>
+              </div>
+            </div>
+            <div class="art-layer album-cover" style="height: calc(205.352 * var(--u)); left: calc(426 * var(--u)); top: calc(281 * var(--u)); width: calc(228.169 * var(--u)); --i: 2">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-36.png">
+            </div>
+            <div class="art-layer album-cover" style="display: flex; align-items: center; justify-content: center; left: calc(665 * var(--u)); height: calc(282.963 * var(--u)); width: calc(282.963 * var(--u)); top: calc(185 * var(--u)); --i: 3">
+              <div style="flex: none; rotate: 4.6deg">
+                <div style="position: relative; height: calc(262.752 * var(--u)); width: calc(262.752 * var(--u))">
+                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-40.png">
+                </div>
+              </div>
+            </div>
+            <div class="art-layer album-cover" style="height: calc(253.801 * var(--u)); left: calc(169 * var(--u)); top: calc(130 * var(--u)); width: calc(250.297 * var(--u)); --i: 4">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-34.png">
+            </div>
+            <div class="art-layer album-cover" style="left: calc(896 * var(--u)); height: calc(295 * var(--u)); width: calc(295 * var(--u)); top: calc(160 * var(--u)); --i: 5">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-46.png">
+            </div>
+            <div class="art-layer album-cover" style="display: flex; align-items: center; justify-content: center; left: calc(726 * var(--u)); height: calc(267.15 * var(--u)); width: calc(267.15 * var(--u)); top: calc(41 * var(--u)); --i: 6">
+              <div style="flex: none; rotate: -10.78deg">
+                <div style="position: relative; height: calc(228.451 * var(--u)); width: calc(228.451 * var(--u))">
+                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-38.png">
+                </div>
+              </div>
+            </div>
+            <div class="art-layer album-cover" style="display: flex; height: calc(301.273 * var(--u)); align-items: center; justify-content: center; left: calc(330 * var(--u)); top: calc(41 * var(--u)); width: calc(293.23 * var(--u)); --i: 7">
+              <div style="flex: none; rotate: 10.89deg">
+                <div style="height: calc(258.942 * var(--u)); position: relative; width: calc(248.801 * var(--u))">
+                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-35.png">
+                </div>
+              </div>
+            </div>
+            <div class="art-layer album-cover" style="height: calc(209.856 * var(--u)); left: calc(268 * var(--u)); top: calc(326 * var(--u)); width: calc(209.004 * var(--u)); --i: 8">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-41.png">
+            </div>
+            <div class="art-layer album-cover" style="height: calc(248.585 * var(--u)); left: calc(384.07 * var(--u)); top: calc(411.41 * var(--u)); width: calc(239.024 * var(--u)); --i: 9">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-42.png">
+            </div>
+            <div class="art-layer album-cover" style="left: calc(763 * var(--u)); height: calc(230 * var(--u)); width: calc(230 * var(--u)); top: calc(371 * var(--u)); --i: 10">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-43.png">
+            </div>
+            <div class="art-layer album-cover" style="left: calc(623 * var(--u)); height: calc(199 * var(--u)); width: calc(199 * var(--u)); top: calc(468 * var(--u)); --i: 11">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-44.png">
+            </div>
+            <div class="art-layer album-cover" style="height: calc(236 * var(--u)); left: calc(66 * var(--u)); top: calc(308 * var(--u)); width: calc(228 * var(--u)); --i: 12">
+              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-45.png">
+            </div>
+          </div>
+        </div>
+        <div class="album-art album-art--mobile" aria-hidden="true">
+          <div class="art-layer album-cover" style="height: calc(67.746 * var(--u)); left: calc(138 * var(--u)); top: calc(57 * var(--u)); width: calc(68.523 * var(--u)); --i: 0">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-37.png">
+          </div>
+          <div class="art-layer album-cover" style="height: calc(66.808 * var(--u)); left: calc(89.12 * var(--u)); top: calc(110.050 * var(--u)); width: calc(74.231 * var(--u)); --i: 1">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-36.png">
+          </div>
+          <div class="art-layer album-cover" style="display: flex; align-items: center; justify-content: center; left: calc(159.95 * var(--u)); height: calc(104.914 * var(--u)); width: calc(104.914 * var(--u)); top: calc(78.530 * var(--u)); --i: 2">
+            <div style="flex: none; rotate: 4.34deg">
+              <div style="position: relative; height: calc(97.797 * var(--u)); width: calc(97.797 * var(--u))">
+                <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-40.png">
+              </div>
+            </div>
+          </div>
+          <div class="art-layer album-cover" style="height: calc(82.57 * var(--u)); left: calc(5.51 * var(--u)); top: calc(60.920 * var(--u)); width: calc(81.43 * var(--u)); --i: 3">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-34.png">
+          </div>
+          <div class="art-layer album-cover" style="left: calc(242.03 * var(--u)); height: calc(95.973 * var(--u)); width: calc(95.973 * var(--u)); top: calc(70.680 * var(--u)); --i: 4">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-46.png">
+          </div>
+          <div class="art-layer album-cover" style="display: flex; align-items: center; justify-content: center; left: calc(181.86 * var(--u)); height: calc(98.477 * var(--u)); width: calc(98.477 * var(--u)); top: calc(31.040 * var(--u)); --i: 5">
+            <div style="flex: none; rotate: -10.78deg">
+              <div style="position: relative; height: calc(84.212 * var(--u)); width: calc(84.212 * var(--u))">
+                <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-38.png">
+              </div>
+            </div>
+          </div>
+          <div class="art-layer album-cover" style="display: flex; height: calc(119.346 * var(--u)); align-items: center; justify-content: center; left: calc(49.24 * var(--u)); top: calc(12.300 * var(--u)); width: calc(116.159 * var(--u)); --i: 6">
+            <div style="flex: none; rotate: 10.89deg">
+              <div style="height: calc(102.577 * var(--u)); position: relative; width: calc(98.559 * var(--u))">
+                <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-35.png">
+              </div>
+            </div>
+          </div>
+          <div class="art-layer album-cover" style="height: calc(85.312 * var(--u)); left: calc(29.23 * var(--u)); top: calc(124.690 * var(--u)); width: calc(84.966 * var(--u)); --i: 7">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-41.png">
+          </div>
+          <div class="art-layer album-cover" style="height: calc(90.73 * var(--u)); left: calc(51 * var(--u)); top: calc(163 * var(--u)); width: calc(87.24 * var(--u)); --i: 8">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-42.png">
+          </div>
+          <div class="art-layer album-cover" style="left: calc(193 * var(--u)); height: calc(96.672 * var(--u)); width: calc(96.672 * var(--u)); top: calc(139 * var(--u)); --i: 9">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-43.png">
+          </div>
+          <div class="art-layer album-cover" style="left: calc(144.02 * var(--u)); height: calc(83.115 * var(--u)); width: calc(83.115 * var(--u)); top: calc(170.890 * var(--u)); --i: 10">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-44.png">
+          </div>
+          <div class="art-layer album-cover" style="height: calc(78.168 * var(--u)); left: calc(-34 * var(--u)); top: calc(115 * var(--u)); width: calc(75.246 * var(--u)); --i: 11">
+            <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/album-45.png">
+          </div>
+        </div>
+        <a class="button album-button" href="404.html">Плейлисты пользователей с похожим вкусом</a>
+      </section>
+
+      <section class="section recommendations" id="recommendations" aria-labelledby="recommendations-title">
+        <div class="recommendations-timeline" data-carousel>
+          <div class="recommendations-scene">
+            <div class="section-copy">
+              <h2 id="recommendations-title">Твой следующий любимый трек может посоветовать ещё незнакомый тебе человек</h2>
+              <p>Открывай рекомендации от пользователей с похожим вкусом и находи музыку, о которой не знал раньше!</p>
+            </div>
+            <div class="recommendations-axis" aria-hidden="true">
+              <picture class="recommendation-outline recommendation-outline--left">
+                <source media="(max-width: 899px)" srcset="assets/recommendation-outline-valentin-mobile.svg">
+                <img class="art-image full-size" src="assets/recommendation-outline-valentin.svg" alt="">
+              </picture>
+              <picture class="recommendation-outline recommendation-outline--right">
+                <source media="(max-width: 899px)" srcset="assets/recommendation-outline-vika-mobile.svg">
+                <img class="art-image full-size" src="assets/recommendation-outline-vika.svg" alt="">
+              </picture>
+            </div>
+            <div class="recommendations-window" aria-label="Карусель рекомендаций" role="region" tabindex="0">
+              <div class="recommendation-layout recommendation-layout--desktop">
+                <div class="recommendation-card" style="--slide-index: 0; --card-left: calc(25% + 2.58 * var(--u)); --card-top: calc(4.18 * var(--u)); --card-width: calc(765.167 * var(--u)); --card-height: calc(600.595 * var(--u)); display: flex; align-items: center; justify-content: center">
+                  <div style="flex: none; rotate: -13.06deg">
+                    <div style="height: calc(459.03 * var(--u)); position: relative; width: calc(679 * var(--u))">
+                      <div class="art-layer" style="display: flex; inset: 9.9% 11.35% 21.56% 12.52%; align-items: center; justify-content: center; container-type: size">
+                        <div style="flex: none; height: hypot(-4.76264cqw,85.7168cqh); rotate: 5.22deg; width: hypot(95.2374cqw,14.2832cqh)">
+                          <div style="position: relative; width: 100%; height: 100%">
+                            <div class="art-layer" style="height: calc(270.816 * var(--u)); left: 0; top: 0; width: calc(494.35 * var(--u))">
+                              <img class="art-image art-fill" alt="" src="assets/recommendation-panel-valentin.svg">
+                            </div>
+                            <div class="art-layer" style="display: contents; left: calc(50% + calc(59.77 * var(--u))); top: calc(56.19 * var(--u)); translate: -50% 0">
+                              <div class="art-layer" style="display: contents; height: calc(83.412 * var(--u)); left: calc(50% + calc(62.05 * var(--u))); top: calc(150.98 * var(--u)); width: calc(243.821 * var(--u)); translate: -50% 0">
+                                <div class="art-layer" style="display: flex; height: calc(65.462 * var(--u)); align-items: center; justify-content: center; left: calc(50% + calc(8.83 * var(--u))); top: calc(168.92 * var(--u)); width: calc(137.381 * var(--u)); translate: -50% 0">
+                                  <div style="flex: none; rotate: -9.57deg">
+                                    <div style="border-color: #b690ebe3; border-width: calc(0.581 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(44.152 * var(--u)); overflow: clip; position: relative; border-radius: calc(31.952 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(131.876 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                      <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(14.08 * var(--u)); justify-content: center; line-height: 0; left: calc(50% - calc(55.3 * var(--u))); font-size: calc(15.946 * var(--u)); top: calc(50% + calc(0.91 * var(--u))); width: calc(109.99 * var(--u)); translate: 0 -50%">
+                                        <p style="line-height: normal">Альтернатива</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="art-layer" style="display: flex; height: calc(59.449 * var(--u)); align-items: center; justify-content: center; left: calc(50% + calc(133.12 * var(--u))); top: calc(150.98 * var(--u)); width: calc(101.685 * var(--u)); translate: -50% 0">
+                                  <div style="flex: none; rotate: -9.57deg">
+                                    <div style="border-color: #b690ebe3; border-width: calc(0.581 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(44.158 * var(--u)); overflow: clip; position: relative; border-radius: calc(31.952 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(95.675 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                      <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(17 * var(--u)); line-height: normal; left: calc(50% - calc(15.08 * var(--u))); font-size: calc(15.946 * var(--u)); top: calc(50% - calc(8.49 * var(--u))); width: calc(31.371 * var(--u))">
+                                        Рок
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="art-layer" style="display: contents; left: calc(182.76 * var(--u)); top: calc(56.19 * var(--u))">
+                                <div class="art-layer" style="display: flex; height: calc(54.663 * var(--u)); align-items: center; justify-content: center; left: calc(182.76 * var(--u)); top: calc(56.19 * var(--u)); width: calc(91.598 * var(--u))">
+                                  <div style="flex: none; rotate: -9.52deg">
+                                    <p style="overflow-wrap: break-word; font-weight: 600; line-height: normal; position: relative; font-size: calc(30 * var(--u)); white-space: nowrap">Creep</p>
+                                  </div>
+                                </div>
+                                <div class="art-layer" style="display: flex; height: calc(64.59 * var(--u)); align-items: center; justify-content: center; left: calc(191.03 * var(--u)); top: calc(84.43 * var(--u)); width: calc(150.771 * var(--u))">
+                                  <div style="flex: none; rotate: -9.52deg">
+                                    <p style="overflow-wrap: break-word; font-weight: 300; line-height: normal; position: relative; font-size: calc(30 * var(--u)); white-space: nowrap">
+                                      Radiohead
+                                    </p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(42.93 * var(--u)); height: calc(54.392 * var(--u)); width: calc(54.392 * var(--u)); top: calc(203.62 * var(--u))">
+                              <div style="flex: none; rotate: -9.62deg">
+                                <div style="position: relative; height: calc(47.171 * var(--u)); width: calc(47.171 * var(--u))">
+                                  <img class="art-image art-fill" alt="" src="assets/recommendation-play.svg">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(38.75 * var(--u)); height: calc(138.044 * var(--u)); width: calc(138.044 * var(--u)); top: calc(60.97 * var(--u))">
+                              <div style="flex: none; rotate: -9.45deg">
+                                <div style="position: relative; border-radius: calc(15 * var(--u)); height: calc(119.98 * var(--u)); width: calc(119.98 * var(--u))">
+                                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; border-radius: calc(15 * var(--u)); width: 100%; height: 100%" alt="" src="assets/recommendation-valentin.png">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; inset: -27.06% -1.17% 67% 31.12%; align-items: center; justify-content: center; container-type: size">
+                              <div style="flex: none; height: hypot(-4.44947cqw,73.9396cqh); rotate: 7.3deg; width: hypot(95.5505cqw,26.0604cqh)">
+                                <div style="backdrop-filter: blur(calc(3.702 * var(--u))); --gradient-from-color: #9368d1; overflow: clip; position: relative; border-radius: calc(15 * var(--u)); width: 100%; height: 100%; --gradient-to-color: #181123; --gradient-to-position: 67.308%; background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                  <div class="art-layer" style="display: flex; height: calc(51.491 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(73.19 * var(--u))); top: calc(50% - calc(27.94 * var(--u))); width: calc(172.37 * var(--u)); translate: 0 -50%">
+                                    <div style="flex: none; rotate: -0.4deg">
+                                      <div style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(50.303 * var(--u)); justify-content: center; line-height: 0; position: relative; font-size: 0px; width: calc(172.027 * var(--u)); white-space: pre-wrap">
+                                        <p style="line-height: 1.2; font-size: calc(20 * var(--u))">Валентин</p>
+                                        <p style="font-weight: 200; line-height: 1.2; font-size: calc(20 * var(--u))">рекомендует трек:</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="art-layer" style="display: flex; height: calc(20.14 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(69.91 * var(--u))); top: calc(50% + calc(5.36 * var(--u))); width: calc(165.127 * var(--u))">
+                                    <div style="flex: none; rotate: -0.4deg">
+                                      <p style="overflow-wrap: break-word; font-weight: 400; line-height: 1.2; position: relative; font-size: calc(16 * var(--u)); white-space: nowrap">Послушай эту песню!</p>
+                                    </div>
+                                  </div>
+                                  <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(14.66 * var(--u)); height: calc(63.326 * var(--u)); width: calc(63.326 * var(--u)); top: calc(12.93 * var(--u))">
+                                    <div style="flex: none; rotate: -0.82deg">
+                                      <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(156.092 * var(--u)); height: calc(62.437 * var(--u)); width: calc(62.437 * var(--u))">
+                                        <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                                          <img class="art-image art-fill" alt="" src="assets/recommendation-avatar.svg">
+                                        </div>
+                                        <div class="art-layer" style="aspect-ratio: 99.9292576229708/95.89816780905699; display: flex; align-items: center; justify-content: center; left: -20.69%; right: -39.36%; top: calc(-16.77 * var(--u)); container-type: size">
+                                          <div style="flex: none; height: hypot(-6.18863cqw,93.2389cqh); rotate: 3.96deg; width: hypot(93.8114cqw,6.7611cqh)">
+                                            <div style="position: relative; width: 100%; height: 100%">
+                                              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-1.png">
+                                            </div>
+                                          </div>
+                                        </div>
+                                        <div class="art-layer" style="aspect-ratio: 133.4661515584121/113.36051788159875; display: flex; align-items: center; justify-content: center; left: -50.47%; right: -63.29%; top: calc(-35.36 * var(--u)); container-type: size">
+                                          <div style="flex: none; height: hypot(-5.85946cqw,91.6577cqh); rotate: 4.3deg; width: hypot(94.1405cqw,8.34227cqh)">
+                                            <div style="position: relative; width: 100%; height: 100%">
+                                              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-2.png">
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="recommendation-card" style="--slide-index: 2; --card-left: calc(71.43% + 3.99 * var(--u)); --card-top: 0px; --card-width: calc(760.899 * var(--u)); --card-height: calc(592.578 * var(--u)); display: flex; align-items: center; justify-content: center">
+                  <div style="flex: none; rotate: 12.24deg">
+                    <div style="height: calc(459.03 * var(--u)); position: relative; width: calc(679 * var(--u))">
+                      <div class="art-layer" style="display: flex; inset: -14.74% 14.58% 67.26% 33.19%; align-items: center; justify-content: center; container-type: size">
+                        <div style="flex: none; height: hypot(10.5105cqw,52.9392cqh); rotate: -17.91deg; width: hypot(89.4895cqw,-47.0608cqh)">
+                          <div style="backdrop-filter: blur(calc(3.702 * var(--u))); --gradient-from-color: #9368d1; overflow: clip; position: relative; border-radius: calc(15 * var(--u)); width: 100%; height: 100%; --gradient-to-color: #181123; --gradient-to-position: 67.308%; background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                            <div class="art-layer" style="display: flex; height: calc(51.491 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(73.19 * var(--u))); top: calc(50% - calc(27.94 * var(--u))); width: calc(172.37 * var(--u)); translate: 0 -50%">
+                              <div style="flex: none; rotate: -0.4deg">
+                                <div style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(50.303 * var(--u)); justify-content: center; line-height: 0; position: relative; font-size: 0px; width: calc(172.027 * var(--u)); white-space: pre-wrap">
+                                  <p style="line-height: 1.2; font-size: calc(20 * var(--u))">Вика</p>
+                                  <p style="font-weight: 200; line-height: 1.2; font-size: calc(20 * var(--u))">рекомендует трек:</p>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; height: calc(20.14 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(69.91 * var(--u))); top: calc(50% + calc(5.36 * var(--u))); width: calc(165.127 * var(--u))">
+                              <div style="flex: none; rotate: -0.4deg">
+                                <p style="overflow-wrap: break-word; font-weight: 400; line-height: 1.2; position: relative; font-size: calc(16 * var(--u)); white-space: nowrap">Послушай эту песню!</p>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(14.66 * var(--u)); height: calc(63.326 * var(--u)); width: calc(63.326 * var(--u)); top: calc(12.93 * var(--u))">
+                              <div style="flex: none; rotate: -0.82deg">
+                                <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(156.092 * var(--u)); height: calc(62.437 * var(--u)); width: calc(62.437 * var(--u))">
+                                  <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                                    <img class="art-image art-fill" alt="" src="assets/recommendation-avatar.svg">
+                                  </div>
+                                  <div class="art-layer" style="aspect-ratio: 99.9292576229708/95.89816780905699; display: flex; align-items: center; justify-content: center; left: -20.69%; right: -39.36%; top: calc(-16.77 * var(--u)); container-type: size">
+                                    <div style="flex: none; height: hypot(-6.18863cqw,93.2389cqh); rotate: 3.96deg; width: hypot(93.8114cqw,6.7611cqh)">
+                                      <div style="position: relative; width: 100%; height: 100%">
+                                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-1.png">
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="art-layer" style="aspect-ratio: 133.4661515584121/113.36051788159875; display: flex; align-items: center; justify-content: center; left: -50.47%; right: -63.29%; top: calc(-35.36 * var(--u)); container-type: size">
+                                    <div style="flex: none; height: hypot(-5.85946cqw,91.6577cqh); rotate: 4.3deg; width: hypot(94.1405cqw,8.34227cqh)">
+                                      <div style="position: relative; width: 100%; height: 100%">
+                                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-2.png">
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(-18.3 * var(--u)); height: calc(107.479 * var(--u)); width: calc(107.479 * var(--u)); top: calc(-16.75 * var(--u))">
+                                    <div style="flex: none; rotate: 18.73deg">
+                                      <div style="position: relative; height: calc(84.754 * var(--u)); width: calc(84.754 * var(--u))">
+                                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-3.png">
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="art-layer" style="display: flex; inset: 9.9% 11.35% 21.56% 12.52%; align-items: center; justify-content: center; container-type: size">
+                        <div style="flex: none; height: hypot(-4.76264cqw,85.7168cqh); rotate: 5.22deg; width: hypot(95.2374cqw,14.2832cqh)">
+                          <div style="position: relative; width: 100%; height: 100%">
+                            <div class="art-layer" style="height: calc(270.816 * var(--u)); left: 0; top: 0; width: calc(494.35 * var(--u))">
+                              <img class="art-image art-fill" alt="" src="assets/recommendation-panel-vika.svg">
+                            </div>
+                            <div class="art-layer" style="display: contents; left: calc(118.99 * var(--u)); top: calc(46.26 * var(--u))">
+                              <div class="art-layer" style="display: contents; height: calc(103.463 * var(--u)); left: calc(118.99 * var(--u)); top: calc(139.6 * var(--u)); width: calc(355.784 * var(--u))">
+                                <div class="art-layer" style="display: flex; height: calc(65.462 * var(--u)); align-items: center; justify-content: center; left: calc(119.19 * var(--u)); top: calc(177.6 * var(--u)); width: calc(137.381 * var(--u))">
+                                  <div style="flex: none; rotate: -9.57deg">
+                                    <div style="border-color: #b690ebe3; border-width: calc(0.581 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(44.152 * var(--u)); overflow: clip; position: relative; border-radius: calc(31.952 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(131.876 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                      <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(14.08 * var(--u)); justify-content: center; line-height: 0; left: calc(50% - calc(55.3 * var(--u))); font-size: calc(15.946 * var(--u)); top: calc(50% + calc(0.91 * var(--u))); width: calc(109.99 * var(--u)); translate: 0 -50%">
+                                        <p style="line-height: normal">Альтернатива</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="art-layer" style="display: flex; height: calc(60.34 * var(--u)); align-items: center; justify-content: center; left: calc(367.56 * var(--u)); top: calc(139.6 * var(--u)); width: calc(107.004 * var(--u))">
+                                  <div style="flex: none; rotate: -9.57deg">
+                                    <div style="border-color: #b690ebe3; border-width: calc(0.581 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(44.152 * var(--u)); overflow: clip; position: relative; border-radius: calc(31.952 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(101.07 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                      <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(17.979 * var(--u)); line-height: normal; left: calc(50% - calc(38.14 * var(--u))); font-size: calc(15.946 * var(--u)); top: calc(50% - calc(10.43 * var(--u))); width: calc(77.276 * var(--u))">
+                                        Ню-метал
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="art-layer" style="display: flex; height: calc(59.449 * var(--u)); align-items: center; justify-content: center; left: calc(261.33 * var(--u)); top: calc(159.66 * var(--u)); width: calc(101.685 * var(--u))">
+                                  <div style="flex: none; rotate: -9.57deg">
+                                    <div style="border-color: #b690ebe3; border-width: calc(0.581 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(44.158 * var(--u)); overflow: clip; position: relative; border-radius: calc(31.952 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(95.675 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                      <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(17 * var(--u)); line-height: normal; left: calc(50% - calc(15.08 * var(--u))); font-size: calc(15.946 * var(--u)); top: calc(50% - calc(8.49 * var(--u))); width: calc(31.371 * var(--u))">
+                                        Рок
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="art-layer" style="display: contents; left: calc(182.76 * var(--u)); top: calc(46.26 * var(--u))">
+                                <div class="art-layer" style="display: flex; height: calc(64.59 * var(--u)); align-items: center; justify-content: center; left: calc(182.76 * var(--u)); top: calc(46.26 * var(--u)); width: calc(150.771 * var(--u))">
+                                  <div style="flex: none; rotate: -9.52deg">
+                                    <p style="overflow-wrap: break-word; font-weight: 600; line-height: normal; position: relative; font-size: calc(30 * var(--u)); white-space: nowrap">Rosemary</p>
+                                  </div>
+                                </div>
+                                <div class="art-layer" style="display: flex; height: calc(60.95 * var(--u)); align-items: center; justify-content: center; left: calc(191.03 * var(--u)); top: calc(88.07 * var(--u)); width: calc(129.074 * var(--u))">
+                                  <div style="flex: none; rotate: -9.52deg">
+                                    <p style="overflow-wrap: break-word; font-weight: 300; line-height: normal; position: relative; font-size: calc(30 * var(--u)); white-space: nowrap">
+                                      Deftones
+                                    </p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(42.93 * var(--u)); height: calc(54.392 * var(--u)); width: calc(54.392 * var(--u)); top: calc(203.62 * var(--u))">
+                              <div style="flex: none; rotate: -9.62deg">
+                                <div style="position: relative; height: calc(47.171 * var(--u)); width: calc(47.171 * var(--u))">
+                                  <img class="art-image art-fill" alt="" src="assets/recommendation-play.svg">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(38.75 * var(--u)); height: calc(138.044 * var(--u)); width: calc(138.044 * var(--u)); top: calc(60.97 * var(--u))">
+                              <div style="flex: none; rotate: -9.45deg">
+                                <div style="position: relative; border-radius: calc(15 * var(--u)); height: calc(119.98 * var(--u)); width: calc(119.98 * var(--u))">
+                                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; border-radius: calc(15 * var(--u)); width: 100%; height: 100%" alt="" src="assets/recommendation-vika.png">
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="recommendation-card" style="--slide-index: 1; --card-left: calc(46.43% - 6.96 * var(--u)); --card-top: calc(161 * var(--u)); --card-width: calc(679 * var(--u)); --card-height: calc(459.03 * var(--u))">
+                  <div class="art-layer" style="display: flex; inset: 9.9% 11.35% 21.56% 12.52%; align-items: center; justify-content: center; container-type: size">
+                    <div style="flex: none; height: hypot(-4.76264cqw,85.7168cqh); rotate: 5.22deg; width: hypot(95.2374cqw,14.2832cqh)">
+                      <div style="position: relative; width: 100%; height: 100%">
+                        <div class="art-layer" style="height: calc(270.816 * var(--u)); left: 0; top: 0; width: calc(494.35 * var(--u))">
+                          <img class="art-image art-fill" alt="" src="assets/recommendation-panel-valentin.svg">
+                        </div>
+                        <div class="art-layer" style="display: contents; left: calc(38.02 * var(--u)); top: calc(60.49 * var(--u))">
+                          <div class="art-layer" style="display: contents; height: calc(103.463 * var(--u)); left: calc(118.99 * var(--u)); top: calc(139.6 * var(--u)); width: calc(355.784 * var(--u))">
+                            <div class="art-layer" style="display: flex; height: calc(65.462 * var(--u)); align-items: center; justify-content: center; left: calc(119.19 * var(--u)); top: calc(177.6 * var(--u)); width: calc(137.381 * var(--u))">
+                              <div style="flex: none; rotate: -9.57deg">
+                                <div style="border-color: #b690ebe3; border-width: calc(0.581 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(44.152 * var(--u)); overflow: clip; position: relative; border-radius: calc(31.952 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(131.876 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                  <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(14.08 * var(--u)); justify-content: center; line-height: 0; left: calc(50% - calc(55.29 * var(--u))); font-size: calc(16 * var(--u)); top: calc(50% + calc(0.66 * var(--u))); width: calc(115.007 * var(--u)); translate: 0 -50%">
+                                    <p style="line-height: normal">Альтернатива</p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; height: calc(60.34 * var(--u)); align-items: center; justify-content: center; left: calc(367.56 * var(--u)); top: calc(139.6 * var(--u)); width: calc(107.004 * var(--u))">
+                              <div style="flex: none; rotate: -9.57deg">
+                                <div style="border-color: #b690ebe3; border-width: calc(0.581 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(44.152 * var(--u)); overflow: clip; position: relative; border-radius: calc(31.952 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(101.07 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                  <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(17.979 * var(--u)); line-height: normal; left: calc(50% - calc(38.14 * var(--u))); font-size: calc(16 * var(--u)); top: calc(50% - calc(10.43 * var(--u))); width: calc(77.276 * var(--u))">
+                                    Ню-метал
+                                  </p>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; height: calc(59.449 * var(--u)); align-items: center; justify-content: center; left: calc(261.33 * var(--u)); top: calc(159.66 * var(--u)); width: calc(101.685 * var(--u))">
+                              <div style="flex: none; rotate: -9.57deg">
+                                <div style="border-color: #b690ebe3; border-width: calc(0.581 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(44.158 * var(--u)); overflow: clip; position: relative; border-radius: calc(31.952 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(95.675 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                  <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(17 * var(--u)); line-height: normal; left: calc(50% - calc(15.08 * var(--u))); font-size: calc(16 * var(--u)); top: calc(50% - calc(8.49 * var(--u))); width: calc(31.371 * var(--u))">
+                                    Рок
+                                  </p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="art-layer" style="display: contents; left: calc(182.76 * var(--u)); top: calc(60.49 * var(--u))">
+                            <div class="art-layer" style="display: flex; height: calc(50.362 * var(--u)); align-items: center; justify-content: center; left: calc(182.76 * var(--u)); top: calc(60.49 * var(--u)); width: calc(65.956 * var(--u))">
+                              <div style="flex: none; rotate: -9.52deg">
+                                <p style="overflow-wrap: break-word; font-weight: 400; line-height: normal; position: relative; font-size: calc(30 * var(--u)); white-space: nowrap">Lost</p>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; height: calc(65.087 * var(--u)); align-items: center; justify-content: center; left: calc(190.12 * var(--u)); top: calc(73.98 * var(--u)); width: calc(153.73 * var(--u))">
+                              <div style="flex: none; rotate: -9.52deg">
+                                <p style="overflow-wrap: break-word; font-weight: 300; line-height: normal; position: relative; font-size: calc(30 * var(--u)); white-space: nowrap">
+                                  Linkin park
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="art-layer" style="display: flex; height: calc(137.603 * var(--u)); align-items: center; justify-content: center; left: calc(38.02 * var(--u)); top: calc(61.33 * var(--u)); width: calc(138.08 * var(--u))">
+                            <div style="flex: none; rotate: -9.53deg">
+                              <div style="height: calc(119.395 * var(--u)); position: relative; border-radius: calc(15 * var(--u)); width: calc(119.976 * var(--u))">
+                                <div class="art-layer" style="inset: 0; overflow: hidden; border-radius: calc(15 * var(--u))">
+                                  <img class="art-layer art-image" style="height: 108.76%; left: -3.63%; top: -3.65%; width: 108.23%" alt="" src="assets/recommendation-arina.png">
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(42.93 * var(--u)); height: calc(54.392 * var(--u)); width: calc(54.392 * var(--u)); top: calc(203.62 * var(--u))">
+                          <div style="flex: none; rotate: -9.62deg">
+                            <div style="position: relative; height: calc(47.171 * var(--u)); width: calc(47.171 * var(--u))">
+                              <img class="art-image art-fill" alt="" src="assets/recommendation-play.svg">
+                            </div>
+                          </div>
+                        </div>
+                        <div class="art-layer" style="display: flex; inset: -39.51% 0.98% 77.33% 28.69%; align-items: center; justify-content: center; container-type: size">
+                          <div style="flex: none; height: hypot(5.06541cqw,71.2327cqh); rotate: -8.35deg; width: hypot(94.9346cqw,-28.7673cqh)">
+                            <div style="backdrop-filter: blur(calc(3.702 * var(--u))); --gradient-from-color: #9368d1; overflow: clip; position: relative; border-radius: calc(15 * var(--u)); width: 100%; height: 100%; --gradient-to-color: #181123; --gradient-to-position: 67.308%; background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                              <div class="art-layer" style="display: flex; height: calc(51.491 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(73.19 * var(--u))); top: calc(50% - calc(27.94 * var(--u))); width: calc(172.37 * var(--u)); translate: 0 -50%">
+                                <div style="flex: none; rotate: -0.4deg">
+                                  <div style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(50.303 * var(--u)); justify-content: center; line-height: 0; position: relative; font-size: 0px; width: calc(172.027 * var(--u)); white-space: pre-wrap">
+                                    <p style="line-height: 1.2; font-size: calc(20 * var(--u))">Арина</p>
+                                    <p style="font-weight: 200; line-height: 1.2; font-size: calc(20 * var(--u))">рекомендует трек:</p>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="art-layer" style="display: flex; height: calc(38.813 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(69.91 * var(--u))); top: calc(50% + calc(5.03 * var(--u))); width: calc(212.66 * var(--u))">
+                                <div style="flex: none; rotate: -0.4deg">
+                                  <p style="overflow-wrap: break-word; font-weight: 400; height: calc(37.345 * var(--u)); line-height: 1.2; position: relative; font-size: calc(16 * var(--u)); width: calc(212.407 * var(--u))">
+                                    Эта песня отлично дополняет твой плейлист!
+                                  </p>
+                                </div>
+                              </div>
+                              <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(14.66 * var(--u)); height: calc(63.326 * var(--u)); width: calc(63.326 * var(--u)); top: calc(12.93 * var(--u))">
+                                <div style="flex: none; rotate: -0.82deg">
+                                  <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(156.092 * var(--u)); height: calc(62.437 * var(--u)); width: calc(62.437 * var(--u))">
+                                    <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                                      <img class="art-image art-fill" alt="" src="assets/recommendation-avatar.svg">
+                                    </div>
+                                    <div class="art-layer" style="aspect-ratio: 99.9292576229708/95.89816780905699; display: flex; align-items: center; justify-content: center; left: -20.69%; right: -39.36%; top: calc(-16.77 * var(--u)); container-type: size">
+                                      <div style="flex: none; height: hypot(-6.18863cqw,93.2389cqh); rotate: 3.96deg; width: hypot(93.8114cqw,6.7611cqh)">
+                                        <div style="position: relative; width: 100%; height: 100%">
+                                          <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-1.png">
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="recommendation-layout recommendation-layout--mobile">
+                <div class="recommendation-card" style="--slide-index: 0; --card-left: calc(50% - 112.3 * var(--u)); --card-top: calc(14 * var(--u)); --card-width: calc(255.407 * var(--u)); --card-height: calc(200.474 * var(--u)); display: flex; align-items: center; justify-content: center">
+                  <div style="flex: none; rotate: -13.06deg">
+                    <div style="height: calc(153.221 * var(--u)); position: relative; width: calc(226.645 * var(--u))">
+                      <div class="art-layer" style="display: flex; inset: 9.9% 11.35% 21.56% 12.52%; align-items: center; justify-content: center; container-type: size">
+                        <div style="flex: none; height: hypot(-4.76264cqw,85.7168cqh); rotate: 5.22deg; width: hypot(95.2374cqw,14.2832cqh)">
+                          <div style="position: relative; width: 100%; height: 100%">
+                            <div class="art-layer" style="height: calc(90.396 * var(--u)); left: 0; top: 0; width: calc(165.01 * var(--u))">
+                              <img class="art-image art-fill" alt="" src="assets/recommendation-panel-valentin-mobile.svg">
+                            </div>
+                            <div class="art-layer" style="display: contents; left: calc(50% + calc(19.95 * var(--u))); top: calc(18.71 * var(--u)); translate: -50% 0">
+                              <div class="art-layer" style="display: contents; height: calc(27.842 * var(--u)); left: calc(50% + calc(20.71 * var(--u))); top: calc(50.4 * var(--u)); width: calc(81.386 * var(--u)); translate: -50% 0">
+                                <div class="art-layer" style="display: flex; height: calc(21.851 * var(--u)); align-items: center; justify-content: center; left: calc(50% + calc(2.95 * var(--u))); top: calc(56.39 * var(--u)); width: calc(45.857 * var(--u)); translate: -50% 0">
+                                  <div style="flex: none; rotate: -9.57deg">
+                                    <div style="border-color: #b690ebe3; border-width: calc(0.194 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(14.738 * var(--u)); overflow: clip; position: relative; border-radius: calc(10.665 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(44.019 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                      <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(4.7 * var(--u)); justify-content: center; line-height: 0; left: calc(50% - calc(18.46 * var(--u))); font-size: calc(5.323 * var(--u)); top: calc(50% + calc(0.3 * var(--u))); width: calc(36.714 * var(--u)); translate: 0 -50%">
+                                        <p style="line-height: normal">Альтернатива</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="art-layer" style="display: flex; height: calc(19.844 * var(--u)); align-items: center; justify-content: center; left: calc(50% + calc(44.43 * var(--u))); top: calc(50.4 * var(--u)); width: calc(33.942 * var(--u)); translate: -50% 0">
+                                  <div style="flex: none; rotate: -9.57deg">
+                                    <div style="border-color: #b690ebe3; border-width: calc(0.194 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(14.74 * var(--u)); overflow: clip; position: relative; border-radius: calc(10.665 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(31.936 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                      <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(5.674 * var(--u)); line-height: normal; left: calc(50% - calc(5.03 * var(--u))); font-size: calc(5.323 * var(--u)); top: calc(50% - calc(2.83 * var(--u))); width: calc(10.472 * var(--u))">
+                                        Рок
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="art-layer" style="display: contents; left: calc(61.01 * var(--u)); top: calc(18.71 * var(--u))">
+                                <div class="art-layer" style="display: flex; height: calc(18.605 * var(--u)); align-items: center; justify-content: center; left: calc(61.01 * var(--u)); top: calc(18.71 * var(--u)); width: calc(30.917 * var(--u))">
+                                  <div style="flex: none; rotate: -9.52deg">
+                                    <p style="overflow-wrap: break-word; font-weight: 600; line-height: normal; position: relative; font-size: calc(10.014 * var(--u)); white-space: nowrap">Creep</p>
+                                  </div>
+                                </div>
+                                <div class="art-layer" style="display: flex; height: calc(21.914 * var(--u)); align-items: center; justify-content: center; left: calc(63.77 * var(--u)); top: calc(28.14 * var(--u)); width: calc(50.641 * var(--u))">
+                                  <div style="flex: none; rotate: -9.52deg">
+                                    <p style="overflow-wrap: break-word; font-weight: 300; line-height: normal; position: relative; font-size: calc(10.014 * var(--u)); white-space: nowrap">
+                                      Radiohead
+                                    </p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(14.33 * var(--u)); height: calc(18.156 * var(--u)); width: calc(18.156 * var(--u)); top: calc(67.97 * var(--u))">
+                              <div style="flex: none; rotate: -9.62deg">
+                                <div style="position: relative; height: calc(15.745 * var(--u)); width: calc(15.745 * var(--u))">
+                                  <img class="art-image art-fill" alt="" src="assets/recommendation-play-mobile.svg">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(12.94 * var(--u)); height: calc(46.078 * var(--u)); width: calc(46.078 * var(--u)); top: calc(20.35 * var(--u))">
+                              <div style="flex: none; rotate: -9.45deg">
+                                <div style="position: relative; border-radius: calc(5.007 * var(--u)); height: calc(40.048 * var(--u)); width: calc(40.048 * var(--u))">
+                                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; border-radius: calc(5.007 * var(--u)); width: 100%; height: 100%" alt="" src="assets/recommendation-valentin.png">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; inset: -27.06% -1.17% 67% 31.12%; align-items: center; justify-content: center; container-type: size">
+                              <div style="flex: none; height: hypot(-4.44947cqw,73.9396cqh); rotate: 7.3deg; width: hypot(95.5505cqw,26.0604cqh)">
+                                <div style="backdrop-filter: blur(calc(1.236 * var(--u))); --gradient-from-color: #9368d1; overflow: clip; position: relative; border-radius: calc(5.007 * var(--u)); width: 100%; height: 100%; --gradient-to-color: #181123; --gradient-to-position: 67.308%; background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                  <div class="art-layer" style="display: flex; height: calc(17.187 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(24.43 * var(--u))); top: calc(50% - calc(9.33 * var(--u))); width: calc(57.536 * var(--u)); translate: 0 -50%">
+                                    <div style="flex: none; rotate: -0.4deg">
+                                      <div style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(16.791 * var(--u)); justify-content: center; line-height: 0; position: relative; font-size: 0px; width: calc(57.421 * var(--u)); white-space: pre-wrap">
+                                        <p style="line-height: 1.2; font-size: calc(6.676 * var(--u))">Валентин</p>
+                                        <p style="font-weight: 200; line-height: 1.2; font-size: calc(6.676 * var(--u))">рекомендует трек:</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="art-layer" style="display: flex; height: calc(6.387 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(23.33 * var(--u))); top: calc(50% + calc(1.78 * var(--u))); width: calc(56.04 * var(--u))">
+                                    <div style="flex: none; rotate: -0.4deg">
+                                      <p style="overflow-wrap: break-word; font-weight: 400; line-height: 1.2; position: relative; font-size: calc(5.341 * var(--u)); white-space: nowrap">Послушай эту песню!</p>
+                                    </div>
+                                  </div>
+                                  <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(4.89 * var(--u)); height: calc(21.138 * var(--u)); width: calc(21.138 * var(--u)); top: calc(4.31 * var(--u))">
+                                    <div style="flex: none; rotate: -0.82deg">
+                                      <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(52.103 * var(--u)); height: calc(20.841 * var(--u)); width: calc(20.841 * var(--u))">
+                                        <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                                          <img class="art-image art-fill" alt="" src="assets/recommendation-avatar-mobile.svg">
+                                        </div>
+                                        <div class="art-layer" style="aspect-ratio: 33.35565045479919/32.010105310292786; display: flex; align-items: center; justify-content: center; left: -20.69%; right: -39.36%; top: calc(-5.6 * var(--u)); container-type: size">
+                                          <div style="flex: none; height: hypot(-6.18863cqw,93.2389cqh); rotate: 3.96deg; width: hypot(93.8114cqw,6.7611cqh)">
+                                            <div style="position: relative; width: 100%; height: 100%">
+                                              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-1.png">
+                                            </div>
+                                          </div>
+                                        </div>
+                                        <div class="art-layer" style="aspect-ratio: 44.543988588438424/37.84373466927718; display: flex; align-items: center; justify-content: center; left: -50.47%; right: -63.26%; top: calc(-11.8 * var(--u)); container-type: size">
+                                          <div style="flex: none; height: hypot(-5.86115cqw,91.6601cqh); rotate: 4.3deg; width: hypot(94.1388cqw,8.33992cqh)">
+                                            <div style="position: relative; width: 100%; height: 100%">
+                                              <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-2.png">
+                                            </div>
+                                          </div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="recommendation-card" style="--slide-index: 2; --card-left: calc(50% + 106.26 * var(--u)); --card-top: 0px; --card-width: calc(268.523 * var(--u)); --card-height: calc(209.122 * var(--u)); display: flex; align-items: center; justify-content: center">
+                  <div style="flex: none; rotate: 12.24deg">
+                    <div style="height: calc(161.993 * var(--u)); position: relative; width: calc(239.62 * var(--u))">
+                      <div class="art-layer" style="display: flex; inset: -14.74% 14.58% 67.26% 33.19%; align-items: center; justify-content: center; container-type: size">
+                        <div style="flex: none; height: hypot(10.5105cqw,52.9392cqh); rotate: -17.91deg; width: hypot(89.4895cqw,-47.0608cqh)">
+                          <div style="backdrop-filter: blur(calc(1.306 * var(--u))); --gradient-from-color: #9368d1; overflow: clip; position: relative; border-radius: calc(5.294 * var(--u)); width: 100%; height: 100%; --gradient-to-color: #181123; --gradient-to-position: 67.308%; background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                            <div class="art-layer" style="display: flex; height: calc(18.171 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(25.83 * var(--u))); top: calc(50% - calc(9.86 * var(--u))); width: calc(60.83 * var(--u)); translate: 0 -50%">
+                              <div style="flex: none; rotate: -0.4deg">
+                                <div style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(17.752 * var(--u)); justify-content: center; line-height: 0; position: relative; font-size: 0px; width: calc(60.709 * var(--u)); white-space: pre-wrap">
+                                  <p style="line-height: 1.2; font-size: calc(7.058 * var(--u))">Вика</p>
+                                  <p style="font-weight: 200; line-height: 1.2; font-size: calc(7.058 * var(--u))">рекомендует трек:</p>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; height: calc(7.408 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(24.67 * var(--u))); top: calc(50% + calc(1.89 * var(--u))); width: calc(59.047 * var(--u))">
+                              <div style="flex: none; rotate: -0.4deg">
+                                <p style="overflow-wrap: break-word; font-weight: 400; line-height: 1.2; position: relative; font-size: calc(5.646 * var(--u)); white-space: nowrap">Послушай эту песню!</p>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(5.17 * var(--u)); height: calc(22.348 * var(--u)); width: calc(22.348 * var(--u)); top: calc(4.56 * var(--u))">
+                              <div style="flex: none; rotate: -0.82deg">
+                                <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(55.085 * var(--u)); height: calc(22.034 * var(--u)); width: calc(22.034 * var(--u))">
+                                  <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                                    <img class="art-image art-fill" alt="" src="assets/recommendation-avatar-vika-mobile.svg">
+                                  </div>
+                                  <div class="art-layer" style="aspect-ratio: 35.26523421252561/33.84265260071891; display: flex; align-items: center; justify-content: center; left: -20.69%; right: -39.36%; top: calc(-5.92 * var(--u)); container-type: size">
+                                    <div style="flex: none; height: hypot(-6.18863cqw,93.2389cqh); rotate: 3.96deg; width: hypot(93.8114cqw,6.7611cqh)">
+                                      <div style="position: relative; width: 100%; height: 100%">
+                                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-1.png">
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="art-layer" style="aspect-ratio: 47.09410499971318/40.01026745945637; display: flex; align-items: center; justify-content: center; left: -50.48%; right: -63.26%; top: calc(-12.48 * var(--u)); container-type: size">
+                                    <div style="flex: none; height: hypot(-5.86115cqw,91.6601cqh); rotate: 4.3deg; width: hypot(94.1388cqw,8.33992cqh)">
+                                      <div style="position: relative; width: 100%; height: 100%">
+                                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-2.png">
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(-6.46 * var(--u)); height: calc(37.93 * var(--u)); width: calc(37.93 * var(--u)); top: calc(-5.91 * var(--u))">
+                                    <div style="flex: none; rotate: 18.73deg">
+                                      <div style="position: relative; height: calc(29.91 * var(--u)); width: calc(29.91 * var(--u))">
+                                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-3.png">
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="art-layer" style="display: flex; inset: 9.9% 11.35% 21.56% 12.52%; align-items: center; justify-content: center; container-type: size">
+                        <div style="flex: none; height: hypot(-4.76264cqw,85.7168cqh); rotate: 5.22deg; width: hypot(95.2374cqw,14.2832cqh)">
+                          <div style="position: relative; width: 100%; height: 100%">
+                            <div class="art-layer" style="height: calc(95.572 * var(--u)); left: 0; top: 0; width: calc(174.457 * var(--u))">
+                              <img class="art-image art-fill" alt="" src="assets/recommendation-panel-vika-mobile.svg">
+                            </div>
+                            <div class="art-layer" style="display: contents; left: calc(41.99 * var(--u)); top: calc(16.25 * var(--u))">
+                              <div class="art-layer" style="display: contents; height: calc(36.512 * var(--u)); left: calc(41.99 * var(--u)); top: calc(49.27 * var(--u)); width: calc(125.557 * var(--u))">
+                                <div class="art-layer" style="display: flex; height: calc(23.102 * var(--u)); align-items: center; justify-content: center; left: calc(42.06 * var(--u)); top: calc(62.67 * var(--u)); width: calc(48.482 * var(--u))">
+                                  <div style="flex: none; rotate: -9.57deg">
+                                    <div style="border-color: #b690ebe3; border-width: calc(0.205 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(15.581 * var(--u)); overflow: clip; position: relative; border-radius: calc(11.276 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(46.539 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                      <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(4.969 * var(--u)); justify-content: center; line-height: 0; left: calc(50% - calc(19.52 * var(--u))); font-size: calc(5.627 * var(--u)); top: calc(50% + calc(0.32 * var(--u))); width: calc(38.816 * var(--u)); translate: 0 -50%">
+                                        <p style="line-height: normal">Альтернатива</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="art-layer" style="display: flex; height: calc(21.294 * var(--u)); align-items: center; justify-content: center; left: calc(129.71 * var(--u)); top: calc(49.27 * var(--u)); width: calc(37.762 * var(--u))">
+                                  <div style="flex: none; rotate: -9.57deg">
+                                    <div style="border-color: #b690ebe3; border-width: calc(0.205 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(15.581 * var(--u)); overflow: clip; position: relative; border-radius: calc(11.276 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(35.668 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                      <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(6.345 * var(--u)); line-height: normal; left: calc(50% - calc(13.46 * var(--u))); font-size: calc(5.627 * var(--u)); top: calc(50% - calc(3.68 * var(--u))); width: calc(27.271 * var(--u))">
+                                        Ню-метал
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                                <div class="art-layer" style="display: flex; height: calc(20.98 * var(--u)); align-items: center; justify-content: center; left: calc(92.22 * var(--u)); top: calc(56.34 * var(--u)); width: calc(35.885 * var(--u))">
+                                  <div style="flex: none; rotate: -9.57deg">
+                                    <div style="border-color: #b690ebe3; border-width: calc(0.205 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(15.583 * var(--u)); overflow: clip; position: relative; border-radius: calc(11.276 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(33.764 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                      <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(5.999 * var(--u)); line-height: normal; left: calc(50% - calc(5.32 * var(--u))); font-size: calc(5.627 * var(--u)); top: calc(50% - calc(3 * var(--u))); width: calc(11.071 * var(--u))">
+                                        Рок
+                                      </p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="art-layer" style="display: contents; left: calc(64.5 * var(--u)); top: calc(16.25 * var(--u))">
+                                <div class="art-layer" style="display: flex; height: calc(22.41 * var(--u)); align-items: center; justify-content: center; left: calc(64.5 * var(--u)); top: calc(16.25 * var(--u)); width: calc(53.6 * var(--u))">
+                                  <div style="flex: none; rotate: -9.52deg">
+                                    <p style="overflow-wrap: break-word; font-weight: 600; line-height: normal; position: relative; font-size: calc(10.587 * var(--u)); white-space: nowrap">Rosemary</p>
+                                  </div>
+                                </div>
+                                <div class="art-layer" style="display: flex; height: calc(21.087 * var(--u)); align-items: center; justify-content: center; left: calc(67.42 * var(--u)); top: calc(31.04 * var(--u)); width: calc(45.71 * var(--u))">
+                                  <div style="flex: none; rotate: -9.52deg">
+                                    <p style="overflow-wrap: break-word; font-weight: 300; line-height: normal; position: relative; font-size: calc(10.587 * var(--u)); white-space: nowrap">
+                                      Deftones
+                                    </p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(15.15 * var(--u)); height: calc(19.195 * var(--u)); width: calc(19.195 * var(--u)); top: calc(71.86 * var(--u))">
+                              <div style="flex: none; rotate: -9.62deg">
+                                <div style="position: relative; height: calc(16.647 * var(--u)); width: calc(16.647 * var(--u))">
+                                  <img class="art-image art-fill" alt="" src="assets/recommendation-play-vika-mobile.svg">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(13.68 * var(--u)); height: calc(48.716 * var(--u)); width: calc(48.716 * var(--u)); top: calc(21.52 * var(--u))">
+                              <div style="flex: none; rotate: -9.45deg">
+                                <div style="position: relative; border-radius: calc(5.294 * var(--u)); height: calc(42.341 * var(--u)); width: calc(42.341 * var(--u))">
+                                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; border-radius: calc(5.294 * var(--u)); width: 100%; height: 100%" alt="" src="assets/recommendation-vika.png">
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="recommendation-card" style="--slide-index: 1; --card-left: calc(50% - 5.17 * var(--u)); --card-top: calc(59 * var(--u)); --card-width: calc(291.658 * var(--u)); --card-height: calc(197.172 * var(--u))">
+                  <div class="art-layer" style="display: flex; inset: 9.9% 11.35% 21.56% 12.52%; align-items: center; justify-content: center; container-type: size">
+                    <div style="flex: none; height: hypot(-4.76264cqw,85.7168cqh); rotate: 5.22deg; width: hypot(95.2374cqw,14.2832cqh)">
+                      <div style="position: relative; width: 100%; height: 100%">
+                        <div class="art-layer" style="height: calc(116.326 * var(--u)); left: 0; top: 0; width: calc(212.343 * var(--u))">
+                          <img class="art-image art-fill" alt="" src="assets/recommendation-panel-arina-mobile.svg">
+                        </div>
+                        <div class="art-layer" style="display: contents; left: calc(16.33 * var(--u)); top: calc(25.95 * var(--u))">
+                          <div class="art-layer" style="display: contents; height: calc(44.441 * var(--u)); left: calc(51.11 * var(--u)); top: calc(59.97 * var(--u)); width: calc(152.823 * var(--u))">
+                            <div class="art-layer" style="display: flex; height: calc(28.119 * var(--u)); align-items: center; justify-content: center; left: calc(51.2 * var(--u)); top: calc(76.29 * var(--u)); width: calc(59.011 * var(--u))">
+                              <div style="flex: none; rotate: -9.57deg">
+                                <div style="border-color: #b690ebe3; border-width: calc(0.25 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(18.965 * var(--u)); overflow: clip; position: relative; border-radius: calc(13.725 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(56.646 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                  <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(6.048 * var(--u)); justify-content: center; line-height: 0; left: calc(50% - calc(23.75 * var(--u))); font-size: calc(6.873 * var(--u)); top: calc(50% + calc(0.28 * var(--u))); width: calc(49.4 * var(--u)); translate: 0 -50%">
+                                    <p style="line-height: normal">Альтернатива</p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; height: calc(25.919 * var(--u)); align-items: center; justify-content: center; left: calc(157.88 * var(--u)); top: calc(59.97 * var(--u)); width: calc(45.962 * var(--u))">
+                              <div style="flex: none; rotate: -9.57deg">
+                                <div style="border-color: #b690ebe3; border-width: calc(0.25 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(18.965 * var(--u)); overflow: clip; position: relative; border-radius: calc(13.725 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(43.414 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                  <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(7.722 * var(--u)); line-height: normal; left: calc(50% - calc(16.38 * var(--u))); font-size: calc(6.873 * var(--u)); top: calc(50% - calc(4.48 * var(--u))); width: calc(33.193 * var(--u))">
+                                    Ню-метал
+                                  </p>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; height: calc(25.536 * var(--u)); align-items: center; justify-content: center; left: calc(112.25 * var(--u)); top: calc(68.58 * var(--u)); width: calc(43.678 * var(--u))">
+                              <div style="flex: none; rotate: -9.57deg">
+                                <div style="border-color: #b690ebe3; border-width: calc(0.25 * var(--u)); border-style: solid; --gradient-from-color: #b690eb33; height: calc(18.968 * var(--u)); overflow: clip; position: relative; border-radius: calc(13.725 * var(--u)); --gradient-to-color: #1a162033; --gradient-to-position: 79.971%; --gradient-via-color: #1c162433; --gradient-via-position: 48.701%; width: calc(41.096 * var(--u)); background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                                  <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; height: calc(7.302 * var(--u)); line-height: normal; left: calc(50% - calc(6.48 * var(--u))); font-size: calc(6.873 * var(--u)); top: calc(50% - calc(3.65 * var(--u))); width: calc(13.475 * var(--u))">
+                                    Рок
+                                  </p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="art-layer" style="display: contents; left: calc(78.5 * var(--u)); top: calc(25.95 * var(--u))">
+                            <div class="art-layer" style="display: flex; height: calc(22.054 * var(--u)); align-items: center; justify-content: center; left: calc(78.5 * var(--u)); top: calc(25.95 * var(--u)); width: calc(28.62 * var(--u))">
+                              <div style="flex: none; rotate: -9.52deg">
+                                <p style="overflow-wrap: break-word; font-weight: 400; line-height: normal; position: relative; font-size: calc(12.886 * var(--u)); white-space: nowrap">Lost</p>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; height: calc(28.341 * var(--u)); align-items: center; justify-content: center; left: calc(81.67 * var(--u)); top: calc(31.78 * var(--u)); width: calc(66.096 * var(--u))">
+                              <div style="flex: none; rotate: -9.52deg">
+                                <p style="overflow-wrap: break-word; font-weight: 300; line-height: normal; position: relative; font-size: calc(12.886 * var(--u)); white-space: nowrap">
+                                  Linkin park
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="art-layer" style="display: flex; height: calc(59.106 * var(--u)); align-items: center; justify-content: center; left: calc(16.33 * var(--u)); top: calc(26.34 * var(--u)); width: calc(59.311 * var(--u))">
+                            <div style="flex: none; rotate: -9.53deg">
+                              <div style="height: calc(51.285 * var(--u)); position: relative; border-radius: calc(6.443 * var(--u)); width: calc(51.535 * var(--u))">
+                                <div class="art-layer" style="inset: 0; overflow: hidden; border-radius: calc(6.443 * var(--u))">
+                                  <img class="art-layer art-image" style="height: 108.76%; left: -3.63%; top: -3.65%; width: 108.23%" alt="" src="assets/recommendation-arina.png">
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(18.44 * var(--u)); height: calc(23.364 * var(--u)); width: calc(23.364 * var(--u)); top: calc(87.46 * var(--u))">
+                          <div style="flex: none; rotate: -9.62deg">
+                            <div style="position: relative; height: calc(20.262 * var(--u)); width: calc(20.262 * var(--u))">
+                              <img class="art-image art-fill" alt="" src="assets/recommendation-play-arina-mobile.svg">
+                            </div>
+                          </div>
+                        </div>
+                        <div class="art-layer" style="display: flex; inset: -39.51% 0.98% 77.33% 28.69%; align-items: center; justify-content: center; container-type: size">
+                          <div style="flex: none; height: hypot(5.06541cqw,71.2327cqh); rotate: -8.35deg; width: hypot(94.9346cqw,-28.7673cqh)">
+                            <div style="backdrop-filter: blur(calc(1.59 * var(--u))); --gradient-from-color: #9368d1; overflow: clip; position: relative; border-radius: calc(6.443 * var(--u)); width: 100%; height: 100%; --gradient-to-color: #181123; --gradient-to-position: 67.308%; background-image: linear-gradient(to right, var(--gradient-from-color, transparent) var(--gradient-from-position, 0%), var(--gradient-via-color, var(--gradient-to-color, transparent)) var(--gradient-via-position, 100%), var(--gradient-to-color, transparent) var(--gradient-to-position, 100%))">
+                              <div class="art-layer" style="display: flex; height: calc(22.117 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(31.44 * var(--u))); top: calc(50% - calc(12 * var(--u))); width: calc(74.04 * var(--u)); translate: 0 -50%">
+                                <div style="flex: none; rotate: -0.4deg">
+                                  <div style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; height: calc(21.607 * var(--u)); justify-content: center; line-height: 0; position: relative; font-size: 0px; width: calc(73.892 * var(--u)); white-space: pre-wrap">
+                                    <p style="line-height: 1.2; font-size: calc(8.591 * var(--u))">Арина</p>
+                                    <p style="font-weight: 200; line-height: 1.2; font-size: calc(8.591 * var(--u))">рекомендует трек:</p>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="art-layer" style="display: flex; height: calc(16.672 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(30.03 * var(--u))); top: calc(50% + calc(2.16 * var(--u))); width: calc(91.346 * var(--u))">
+                                <div style="flex: none; rotate: -0.4deg">
+                                  <p style="overflow-wrap: break-word; font-weight: 400; height: calc(16.041 * var(--u)); line-height: 1.2; position: relative; font-size: calc(6.873 * var(--u)); width: calc(91.238 * var(--u))">
+                                    Эта песня отлично дополняет твой плейлист!
+                                  </p>
+                                </div>
+                              </div>
+                              <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(6.3 * var(--u)); height: calc(27.201 * var(--u)); width: calc(27.201 * var(--u)); top: calc(5.55 * var(--u))">
+                                <div style="flex: none; rotate: -0.82deg">
+                                  <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(67.048 * var(--u)); height: calc(26.819 * var(--u)); width: calc(26.819 * var(--u))">
+                                    <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                                      <img class="art-image art-fill" alt="" src="assets/recommendation-avatar-arina-mobile.svg">
+                                    </div>
+                                    <div class="art-layer" style="aspect-ratio: 42.92364698778306/41.19212778145939; display: flex; align-items: center; justify-content: center; left: -20.69%; right: -39.36%; top: calc(-7.2 * var(--u)); container-type: size">
+                                      <div style="flex: none; height: hypot(-6.18863cqw,93.2389cqh); rotate: 3.96deg; width: hypot(93.8114cqw,6.7611cqh)">
+                                        <div style="position: relative; width: 100%; height: 100%">
+                                          <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-1.png">
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="recommendations-actions">
+          <a class="button recommendations-button" href="404.html">Посмотреть ещё рекомендации</a>
+        </div>
+      </section>
+
+      <section class="section share" aria-labelledby="share-title">
+        <div class="section-copy">
+          <h2 id="share-title">Делюсь тем,<br>что любишь</h2>
+          <p>Создавай и отправляй подборки друзьям,<br>пусть твоя музыка вдохновляет других!</p>
+        </div>
+        <div class="artwork artwork--desktop">
+          <div class="art-layer" style="display: flex; height: calc(248.539 * var(--u)); align-items: center; justify-content: center; left: calc(60.71% + calc(3.81 * var(--u))); top: calc(5 * var(--u)); width: calc(490.198 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 0.27deg">
+              <div class="playlist-gradient" style="height: calc(246.239 * var(--u)); overflow: clip; position: relative; border-radius: calc(15 * var(--u)); width: calc(489.044 * var(--u))">
+                <div class="art-layer" style="display: contents; left: calc(10.8 * var(--u)); top: calc(7.95 * var(--u))">
+                  <div class="art-layer" style="background-color: #392c4d; height: calc(204.029 * var(--u)); left: calc(10.8 * var(--u)); overflow: clip; border-radius: calc(13.673 * var(--u)); top: calc(7.95 * var(--u)); width: calc(196.923 * var(--u))">
+                    <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(50% + calc(7.09 * var(--u))); height: calc(235.099 * var(--u)); width: calc(235.099 * var(--u)); top: calc(50% - calc(0.51 * var(--u))); translate: -50% -50%">
+                      <div style="flex: none; rotate: -0.27deg">
+                        <div style="position: relative; height: calc(234 * var(--u)); width: calc(234 * var(--u))">
+                          <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/playlist-summer.png">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 600; justify-content: flex-end; line-height: 0; left: calc(344.12 * var(--u)); font-size: calc(31.288 * var(--u)); text-align: center; top: calc(58.85 * var(--u)); letter-spacing: -0.06em; white-space: nowrap; translate: -50% -100%">
+                  <p style="line-height: 1.296">Лето в городе</p>
+                </div>
+                <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; justify-content: center; line-height: 0; left: calc(309.52 * var(--u)); font-size: calc(28.159 * var(--u)); text-align: center; top: calc(84.59 * var(--u)); letter-spacing: -0.06em; white-space: nowrap; translate: -50% -50%">
+                  <p style="line-height: 1.296">210 треков</p>
+                </div>
+                <div class="art-layer" style="inset: 54.42% 27.07% 26.09% 64.14%">
+                  <div class="art-layer" style="inset: -2.08% -2.33%">
+                    <img class="art-image" style="width: 100%; height: 100%" alt="" src="assets/playlist-play.svg">
+                  </div>
+                </div>
+                <div class="art-layer" style="height: calc(59.983 * var(--u)); left: 47.38%; right: 40.35%; top: calc(50% + calc(30.32 * var(--u))); translate: 0 -50%">
+                  <div class="art-layer" style="inset: -1.56%">
+                    <img class="art-image" style="width: 100%; height: 100%" alt="" src="assets/playlist-heart.svg">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="art-layer" style="display: flex; height: calc(248.539 * var(--u)); align-items: center; justify-content: center; left: calc(78.57% - calc(47.99 * var(--u))); top: calc(181.940 * var(--u)); width: calc(490.198 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 0.27deg">
+              <div class="playlist-gradient" style="height: calc(246.239 * var(--u)); overflow: clip; position: relative; border-radius: calc(15 * var(--u)); width: calc(489.044 * var(--u))">
+                <div class="art-layer" style="display: contents; left: calc(18.86 * var(--u)); top: calc(19.23 * var(--u))">
+                  <div class="art-layer" style="background-color: #392c4d; height: calc(196.053 * var(--u)); left: calc(18.86 * var(--u)); overflow: clip; border-radius: calc(13.673 * var(--u)); top: calc(19.23 * var(--u)); width: calc(189.225 * var(--u))">
+                    <div class="art-layer" style="height: calc(251.897 * var(--u)); left: 0; top: 0; width: calc(188.987 * var(--u))">
+                      <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/playlist-car.png">
+                    </div>
+                  </div>
+                </div>
+                <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 600; justify-content: flex-end; line-height: 0; left: calc(316.26 * var(--u)); font-size: calc(31.288 * var(--u)); text-align: center; top: calc(59.38 * var(--u)); letter-spacing: -0.06em; white-space: nowrap; translate: -50% -100%">
+                  <p style="line-height: 1.296">В машине</p>
+                </div>
+                <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; justify-content: center; line-height: 0; left: calc(309.52 * var(--u)); font-size: calc(28.159 * var(--u)); text-align: center; top: calc(84.59 * var(--u)); letter-spacing: -0.06em; white-space: nowrap; translate: -50% -50%">
+                  <p style="line-height: 1.296">210 треков</p>
+                </div>
+                <div class="art-layer" style="inset: 54.42% 27.07% 26.09% 64.14%">
+                  <div class="art-layer" style="inset: -2.08% -2.33%">
+                    <img class="art-image" style="width: 100%; height: 100%" alt="" src="assets/playlist-play.svg">
+                  </div>
+                </div>
+                <div class="art-layer" style="height: calc(59.983 * var(--u)); left: 47.38%; right: 40.35%; top: calc(50% + calc(30.32 * var(--u))); translate: 0 -50%">
+                  <div class="art-layer" style="inset: -1.56%">
+                    <img class="art-image" style="width: 100%; height: 100%" alt="" src="assets/playlist-heart.svg">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="artwork artwork--mobile">
+          <div class="art-layer" style="display: flex; height: calc(85.596 * var(--u)); align-items: center; justify-content: center; left: calc(50% - calc(41.59 * var(--u))); top: calc(111 * var(--u)); width: calc(168.822 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: 0.27deg">
+              <div class="playlist-gradient" style="height: calc(84.804 * var(--u)); overflow: clip; position: relative; border-radius: calc(5.166 * var(--u)); width: calc(168.424 * var(--u))">
+                <div class="art-layer" style="display: contents; left: calc(3.72 * var(--u)); top: calc(2.74 * var(--u))">
+                  <div class="art-layer" style="background-color: #392c4d; height: calc(70.267 * var(--u)); left: calc(3.72 * var(--u)); overflow: clip; border-radius: calc(4.709 * var(--u)); top: calc(2.74 * var(--u)); width: calc(67.82 * var(--u))">
+                    <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(50% + calc(2.44 * var(--u))); height: calc(80.967 * var(--u)); width: calc(80.967 * var(--u)); top: calc(50% - calc(0.18 * var(--u))); translate: -50% -50%">
+                      <div style="flex: none; rotate: -0.27deg">
+                        <div style="position: relative; height: calc(80.588 * var(--u)); width: calc(80.588 * var(--u))">
+                          <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/playlist-summer.png">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 600; justify-content: flex-end; line-height: 0; left: calc(118.57 * var(--u)); font-size: calc(10.775 * var(--u)); text-align: center; top: calc(20.15 * var(--u)); letter-spacing: -0.06em; white-space: nowrap; translate: -50% -100%">
+                  <p style="line-height: 1.296">Лето в городе</p>
+                </div>
+                <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; justify-content: center; line-height: 0; left: calc(106.85 * var(--u)); font-size: calc(9.698 * var(--u)); text-align: center; top: calc(29.43 * var(--u)); letter-spacing: -0.06em; white-space: nowrap; translate: -50% -50%">
+                  <p style="line-height: 1.296">210 треков</p>
+                </div>
+                <div class="art-layer" style="inset: 54.42% 27.07% 26.09% 64.14%">
+                  <div class="art-layer" style="inset: -2.08% -2.33%">
+                    <img class="art-image" style="width: 100%; height: 100%" alt="" src="assets/playlist-play-mobile.svg">
+                  </div>
+                </div>
+                <div class="art-layer" style="height: calc(20.658 * var(--u)); left: 47.38%; right: 40.35%; top: calc(50% + calc(10.44 * var(--u))); translate: 0 -50%">
+                  <div class="art-layer" style="inset: -1.56%">
+                    <img class="art-image" style="width: 100%; height: 100%" alt="" src="assets/playlist-heart-mobile.svg">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="art-layer" style="display: flex; height: calc(134.101 * var(--u)); align-items: center; justify-content: center; left: calc(50% + calc(29.34 * var(--u))); top: calc(141 * var(--u)); width: calc(186.678 * var(--u)); translate: -50% 0">
+            <div style="flex: none; rotate: -18.6deg">
+              <div class="playlist-gradient" style="height: calc(84.804 * var(--u)); overflow: clip; position: relative; border-radius: calc(5.166 * var(--u)); width: calc(168.424 * var(--u))">
+                <div class="art-layer" style="display: contents; left: calc(6.5 * var(--u)); top: calc(6.62 * var(--u))">
+                  <div class="art-layer" style="background-color: #392c4d; height: calc(67.52 * var(--u)); left: calc(6.5 * var(--u)); overflow: clip; border-radius: calc(4.709 * var(--u)); top: calc(6.62 * var(--u)); width: calc(65.168 * var(--u))">
+                    <div class="art-layer" style="height: calc(86.752 * var(--u)); left: 0; top: 0; width: calc(65.086 * var(--u))">
+                      <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/playlist-car.png">
+                    </div>
+                  </div>
+                </div>
+                <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 600; justify-content: flex-end; line-height: 0; left: calc(109.09 * var(--u)); font-size: calc(10.775 * var(--u)); text-align: center; top: calc(20.33 * var(--u)); letter-spacing: -0.06em; white-space: nowrap; translate: -50% -100%">
+                  <p style="line-height: 1.296">В машине</p>
+                </div>
+                <div class="art-layer" style="overflow-wrap: break-word; display: flex; flex-direction: column; font-weight: 400; justify-content: center; line-height: 0; left: calc(106.85 * var(--u)); font-size: calc(9.698 * var(--u)); text-align: center; top: calc(29.43 * var(--u)); letter-spacing: -0.06em; white-space: nowrap; translate: -50% -50%">
+                  <p style="line-height: 1.296">210 треков</p>
+                </div>
+                <div class="art-layer" style="inset: 54.42% 27.07% 26.09% 64.14%">
+                  <div class="art-layer" style="inset: -2.08% -2.33%">
+                    <img class="art-image" style="width: 100%; height: 100%" alt="" src="assets/playlist-play-mobile.svg">
+                  </div>
+                </div>
+                <div class="art-layer" style="height: calc(20.658 * var(--u)); left: 47.38%; right: 40.35%; top: calc(50% + calc(10.44 * var(--u))); translate: 0 -50%">
+                  <div class="art-layer" style="inset: -1.56%">
+                    <img class="art-image" style="width: 100%; height: 100%" alt="" src="assets/playlist-heart-mobile.svg">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section features" id="features" aria-labelledby="features-title">
+        <div class="section-copy">
+          <h2 id="features-title">Просто и удобно —<br>Оставаться на одной частоте</h2>
+        </div>
+        <div class="features-window">
+          <div class="features-art features-art--desktop">
+            <div class="art-layer" style="height: calc(579.068 * var(--u)); left: 0; top: calc(-6.17 * var(--u)); width: calc(1360 * var(--u))">
+              <img class="art-image art-fill" alt="" src="assets/features-background.svg">
+            </div>
+            <div class="feature-card">
+              <div class="art-layer" style="display: contents; height: calc(437.615 * var(--u)); left: calc(24.38 * var(--u)); top: calc(33.72 * var(--u)); width: calc(497.693 * var(--u))">
+                <div class="art-layer" style="display: flex; height: calc(433.996 * var(--u)); align-items: center; justify-content: center; left: calc(26.6 * var(--u)); top: calc(35.53 * var(--u)); width: calc(493.248 * var(--u))">
+                  <div style="flex: none; rotate: -13.03deg">
+                    <div style="background-color: #1c1624; border-color: #322840; border-width: calc(18.58 * var(--u)); border-style: solid; height: calc(346.896 * var(--u)); overflow: clip; position: relative; border-radius: calc(17.27 * var(--u)); width: calc(426.019 * var(--u))">
+                      <p class="art-layer" style="overflow-wrap: break-word; font-family: var(--display-font); font-weight: 704; line-height: normal; left: calc(50% - calc(134.17 * var(--u))); font-size: calc(23 * var(--u)); top: calc(50% + calc(24.36 * var(--u))); white-space: nowrap">
+                        Создай профиль
+                      </p>
+                      <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; line-height: normal; left: calc(50% - calc(158.82 * var(--u))); font-size: calc(23 * var(--u)); top: calc(50% + calc(59.94 * var(--u))); white-space: nowrap">
+                        Расскажи, что слушаешь!
+                      </p>
+                      <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(104.08 * var(--u)); height: calc(167.107 * var(--u)); width: calc(167.107 * var(--u)); top: calc(7.56 * var(--u))">
+                        <div style="flex: none; rotate: 5.05deg">
+                          <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(385.365 * var(--u)); height: calc(154.146 * var(--u)); width: calc(154.146 * var(--u))">
+                            <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                              <img class="art-image art-fill" alt="" src="assets/profile-avatar.svg">
+                            </div>
+                            <div class="art-layer" style="aspect-ratio: 246.70795576904754/236.7558941597705; display: flex; align-items: center; justify-content: center; left: -20.69%; right: -39.36%; top: calc(-41.4 * var(--u)); container-type: size">
+                              <div style="flex: none; height: hypot(-6.18863cqw,93.2389cqh); rotate: 3.96deg; width: hypot(93.8114cqw,6.7611cqh)">
+                                <div style="position: relative; width: 100%; height: 100%">
+                                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-1.png">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="aspect-ratio: 329.46007209700474/279.9030634519222; display: flex; align-items: center; justify-content: center; left: -50.47%; right: -63.26%; top: calc(-87.31 * var(--u)); container-type: size">
+                              <div style="flex: none; height: hypot(-5.86115cqw,91.6601cqh); rotate: 4.3deg; width: hypot(94.1388cqw,8.33992cqh)">
+                                <div style="position: relative; width: 100%; height: 100%">
+                                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-2.png">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(-45.19 * var(--u)); height: calc(265.347 * var(--u)); width: calc(265.347 * var(--u)); top: calc(-41.35 * var(--u))">
+                              <div style="flex: none; rotate: 18.73deg">
+                                <div style="position: relative; height: calc(209.242 * var(--u)); width: calc(209.242 * var(--u))">
+                                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-3.png">
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="art-layer" style="display: contents; height: calc(547.098 * var(--u)); left: calc(393.02 * var(--u)); top: calc(36.51 * var(--u)); width: calc(583.566 * var(--u))">
+                <div class="art-layer" style="display: flex; height: calc(391.167 * var(--u)); align-items: center; justify-content: center; left: calc(456.5 * var(--u)); top: calc(114.47 * var(--u)); width: calc(456.595 * var(--u))">
+                  <div style="flex: none; rotate: 7.99deg">
+                    <div style="overflow-wrap: break-word; background-color: #1c1624; border-color: #322840; border-width: calc(19.307 * var(--u)); border-style: solid; height: calc(336.938 * var(--u)); line-height: normal; overflow: clip; position: relative; border-radius: calc(16.775 * var(--u)); font-size: calc(23 * var(--u)); width: calc(413.791 * var(--u))">
+                      <p class="art-layer" style="font-weight: 700; left: calc(50% - calc(84.43 * var(--u))); top: calc(50% + calc(15.78 * var(--u))); white-space: nowrap">
+                        Находи друзей
+                      </p>
+                      <p class="art-layer" style="font-weight: 400; left: calc(50% - calc(126.84 * var(--u))); top: calc(50% + calc(51.77 * var(--u))); width: calc(278.623 * var(--u))">
+                        Смотри, с кем совпадает твой плейлист!
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="art-layer" style="display: contents; height: calc(152.727 * var(--u)); left: calc(50% + calc(38.85 * var(--u))); top: calc(177 * var(--u)); width: calc(300.691 * var(--u)); translate: -50% 0">
+                <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(50% - calc(46.35 * var(--u))); height: calc(130.308 * var(--u)); width: calc(130.308 * var(--u)); top: calc(177 * var(--u)); translate: -50% 0">
+                  <div style="flex: none; rotate: 7.5deg">
+                    <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(290.371 * var(--u)); height: calc(116.148 * var(--u)); width: calc(116.148 * var(--u))">
+                      <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                        <img class="art-image art-fill" alt="" src="assets/friends-avatar.svg">
+                      </div>
+                      <div class="art-layer" style="aspect-ratio: 736/736; left: -19.14%; right: -15.71%; top: calc(-40.42 * var(--u))">
+                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/friend-portrait-1.png">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(50% + calc(35.91 * var(--u))); height: calc(130.308 * var(--u)); width: calc(130.308 * var(--u)); top: calc(187.82 * var(--u)); translate: -50% 0">
+                  <div style="flex: none; rotate: 7.5deg">
+                    <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(290.371 * var(--u)); height: calc(116.148 * var(--u)); width: calc(116.148 * var(--u))">
+                      <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                        <img class="art-image art-fill" alt="" src="assets/friends-avatar.svg">
+                      </div>
+                      <div class="art-layer" style="aspect-ratio: 736/736; left: -22.71%; right: 11.34%; top: calc(-6.06 * var(--u))">
+                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/friend-portrait-2.png">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(50% + calc(124.04 * var(--u))); height: calc(130.308 * var(--u)); width: calc(130.308 * var(--u)); top: calc(199.42 * var(--u)); translate: -50% 0">
+                  <div style="flex: none; rotate: 7.5deg">
+                    <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(290.371 * var(--u)); height: calc(116.148 * var(--u)); width: calc(116.148 * var(--u))">
+                      <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                        <img class="art-image art-fill" alt="" src="assets/friends-avatar.svg">
+                      </div>
+                      <div class="art-layer" style="aspect-ratio: 720/720; left: -0.05%; right: 0; top: 0">
+                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/friend-portrait-3.png">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="art-layer" style="display: contents; height: calc(415.069 * var(--u)); left: calc(886 * var(--u)); top: calc(55 * var(--u)); width: calc(458.794 * var(--u))">
+                <div class="art-layer" style="display: flex; height: calc(310.797 * var(--u)); align-items: center; justify-content: center; left: calc(928.45 * var(--u)); top: calc(107.14 * var(--u)); width: calc(373.888 * var(--u))">
+                  <div style="flex: none; rotate: -3.01deg">
+                    <div style="background-color: #1c1624; border-color: #322840; border-width: calc(17.196 * var(--u)); border-style: solid; height: calc(292.354 * var(--u)); overflow: clip; position: relative; border-radius: calc(14.555 * var(--u)); width: calc(359.038 * var(--u))">
+                      <p class="art-layer" style="overflow-wrap: break-word; font-family: var(--display-font); font-weight: 704; line-height: normal; left: calc(50% - calc(165.22 * var(--u))); font-size: calc(22 * var(--u)); top: calc(50% + calc(11.3 * var(--u))); white-space: nowrap">
+                        Обменивайся музыкой!
+                      </p>
+                      <p class="art-layer" style="overflow-wrap: break-word; font-weight: 400; line-height: normal; left: calc(50% - calc(164.81 * var(--u))); font-size: calc(24 * var(--u)); top: calc(50% + calc(41.61 * var(--u))); width: calc(318.792 * var(--u))">
+                        Отправляй треки и получай рекомендации
+                      </p>
+                      <div class="art-layer" style="display: flex; height: calc(130.736 * var(--u)); align-items: center; justify-content: center; left: 17.9%; right: 17.15%; top: calc(50% - calc(59.06 * var(--u))); translate: 0 -50%; container-type: size">
+                        <div style="flex: none; height: hypot(-2.67784cqw,90.8757cqh); rotate: 3.01deg; width: hypot(97.3222cqw,9.12433cqh)">
+                          <div style="position: relative; width: 100%; height: 100%">
+                            <img class="art-image art-fill" alt="" src="assets/feature-notes.svg">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="features-art features-art--mobile">
+            <div class="art-layer" style="height: calc(177.791 * var(--u)); left: 0; top: calc(-1.9 * var(--u)); width: calc(417.561 * var(--u))">
+              <img class="art-image art-fill" alt="" src="assets/features-background-mobile.svg">
+            </div>
+            <div class="feature-card">
+              <div class="art-layer" style="display: contents; height: calc(134.361 * var(--u)); left: calc(7.48 * var(--u)); top: calc(10.35 * var(--u)); width: calc(152.807 * var(--u))">
+                <div class="art-layer" style="display: flex; height: calc(133.25 * var(--u)); align-items: center; justify-content: center; left: calc(8.17 * var(--u)); top: calc(10.91 * var(--u)); width: calc(151.442 * var(--u))">
+                  <div style="flex: none; rotate: -13.03deg">
+                    <div style="background-color: #1c1624; border-color: #322840; border-width: calc(5.705 * var(--u)); border-style: solid; height: calc(106.507 * var(--u)); overflow: clip; position: relative; border-radius: calc(5.303 * var(--u)); width: calc(130.801 * var(--u))">
+                      <p class="art-layer" style="overflow-wrap: break-word; font-family: var(--display-font); font-weight: 704; line-height: 1.02; left: calc(50% - calc(36.03 * var(--u))); font-size: calc(14 * var(--u)); top: calc(50% + calc(9.84 * var(--u))); width: calc(80.955 * var(--u))">
+                        Создай профиль
+                      </p>
+                      <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(31.96 * var(--u)); height: calc(51.307 * var(--u)); width: calc(51.307 * var(--u)); top: calc(2.32 * var(--u))">
+                        <div style="flex: none; rotate: 5.05deg">
+                          <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(118.319 * var(--u)); height: calc(47.327 * var(--u)); width: calc(47.327 * var(--u))">
+                            <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                              <img class="art-image art-fill" alt="" src="assets/profile-avatar-mobile.svg">
+                            </div>
+                            <div class="art-layer" style="aspect-ratio: 75.74675398208353/72.69117602902833; display: flex; align-items: center; justify-content: center; left: -20.69%; right: -39.36%; top: calc(-12.71 * var(--u)); container-type: size">
+                              <div style="flex: none; height: hypot(-6.18863cqw,93.2389cqh); rotate: 3.96deg; width: hypot(93.8114cqw,6.7611cqh)">
+                                <div style="position: relative; width: 100%; height: 100%">
+                                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-1.png">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="aspect-ratio: 101.15412972645663/85.93864325282675; display: flex; align-items: center; justify-content: center; left: -50.47%; right: -63.26%; top: calc(-26.81 * var(--u)); container-type: size">
+                              <div style="flex: none; height: hypot(-5.86115cqw,91.6601cqh); rotate: 4.3deg; width: hypot(94.1388cqw,8.33992cqh)">
+                                <div style="position: relative; width: 100%; height: 100%">
+                                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-2.png">
+                                </div>
+                              </div>
+                            </div>
+                            <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(-13.87 * var(--u)); height: calc(81.469 * var(--u)); width: calc(81.469 * var(--u)); top: calc(-12.7 * var(--u))">
+                              <div style="flex: none; rotate: 18.73deg">
+                                <div style="position: relative; height: calc(64.244 * var(--u)); width: calc(64.244 * var(--u))">
+                                  <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/listener-portrait-3.png">
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="art-layer" style="display: contents; height: calc(167.976 * var(--u)); left: calc(120.67 * var(--u)); top: calc(11.21 * var(--u)); width: calc(179.172 * var(--u))">
+                <div class="art-layer" style="display: flex; height: calc(120.1 * var(--u)); align-items: center; justify-content: center; left: calc(140.16 * var(--u)); top: calc(35.15 * var(--u)); width: calc(140.188 * var(--u))">
+                  <div style="flex: none; rotate: 7.99deg">
+                    <div style="background-color: #1c1624; border-color: #322840; border-width: calc(5.928 * var(--u)); border-style: solid; height: calc(103.45 * var(--u)); overflow: clip; position: relative; border-radius: calc(5.15 * var(--u)); width: calc(127.046 * var(--u))">
+                      <p class="art-layer" style="overflow-wrap: break-word; font-weight: 700; line-height: normal; left: calc(50% - calc(55.1 * var(--u))); font-size: calc(14 * var(--u)); top: calc(50% + calc(7.53 * var(--u))); width: calc(113.529 * var(--u))">
+                        Находи друзей
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="art-layer" style="display: contents; height: calc(46.892 * var(--u)); left: calc(50% + calc(11.93 * var(--u))); top: calc(54.35 * var(--u)); width: calc(92.321 * var(--u)); translate: -50% 0">
+                <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(50% - calc(14.23 * var(--u))); height: calc(40.008 * var(--u)); width: calc(40.008 * var(--u)); top: calc(54.35 * var(--u)); translate: -50% 0">
+                  <div style="flex: none; rotate: 7.5deg">
+                    <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(89.152 * var(--u)); height: calc(35.661 * var(--u)); width: calc(35.661 * var(--u))">
+                      <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                        <img class="art-image art-fill" alt="" src="assets/friends-avatar-mobile.svg">
+                      </div>
+                      <div class="art-layer" style="aspect-ratio: 736/736; left: -19.14%; right: -15.71%; top: calc(-12.41 * var(--u))">
+                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/friend-portrait-1.png">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(50% + calc(11.02 * var(--u))); height: calc(40.008 * var(--u)); width: calc(40.008 * var(--u)); top: calc(57.67 * var(--u)); translate: -50% 0">
+                  <div style="flex: none; rotate: 7.5deg">
+                    <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(89.152 * var(--u)); height: calc(35.661 * var(--u)); width: calc(35.661 * var(--u))">
+                      <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                        <img class="art-image art-fill" alt="" src="assets/friends-avatar-mobile.svg">
+                      </div>
+                      <div class="art-layer" style="aspect-ratio: 736/736; left: -22.71%; right: 11.34%; top: calc(-1.86 * var(--u))">
+                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/friend-portrait-2.png">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="art-layer" style="display: flex; align-items: center; justify-content: center; left: calc(50% + calc(38.08 * var(--u))); height: calc(40.008 * var(--u)); width: calc(40.008 * var(--u)); top: calc(61.23 * var(--u)); translate: -50% 0">
+                  <div style="flex: none; rotate: 7.5deg">
+                    <div style="background-color: #eaddff; overflow: clip; position: relative; border-radius: calc(89.152 * var(--u)); height: calc(35.661 * var(--u)); width: calc(35.661 * var(--u))">
+                      <div class="art-layer" style="bottom: 10.92%; left: 14.77%; right: 14.77%; top: 25%">
+                        <img class="art-image art-fill" alt="" src="assets/friends-avatar-mobile.svg">
+                      </div>
+                      <div class="art-layer" style="aspect-ratio: 720/720; left: -0.05%; right: 0; top: 0">
+                        <img class="art-layer art-image" style="inset: 0; object-fit: cover; width: 100%; height: 100%" alt="" src="assets/friend-portrait-3.png">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="art-layer" style="display: contents; height: calc(127.439 * var(--u)); left: calc(272.03 * var(--u)); top: calc(16.89 * var(--u)); width: calc(140.864 * var(--u))">
+                <div class="art-layer" style="display: flex; height: calc(95.424 * var(--u)); align-items: center; justify-content: center; left: calc(285.06 * var(--u)); top: calc(32.89 * var(--u)); width: calc(114.795 * var(--u))">
+                  <div style="flex: none; rotate: -3.01deg">
+                    <div style="background-color: #1c1624; border-color: #322840; border-width: calc(5.28 * var(--u)); border-style: solid; height: calc(89.762 * var(--u)); overflow: clip; position: relative; border-radius: calc(4.469 * var(--u)); width: calc(110.235 * var(--u))">
+                      <p class="art-layer" style="overflow-wrap: break-word; font-family: var(--display-font); font-weight: 704; line-height: normal; left: calc(50% - calc(50.73 * var(--u))); font-size: calc(14 * var(--u)); top: calc(50% + calc(3.47 * var(--u))); width: calc(136.334 * var(--u))">
+                        Обменивайся музыкой!
+                      </p>
+                      <div class="art-layer" style="display: flex; height: calc(40.14 * var(--u)); align-items: center; justify-content: center; left: 17.9%; right: 17.15%; top: calc(50% - calc(18.13 * var(--u))); translate: 0 -50%; container-type: size">
+                        <div style="flex: none; height: hypot(-2.67783cqw,90.8756cqh); rotate: 3.01deg; width: hypot(97.3222cqw,9.12437cqh)">
+                          <div style="position: relative; width: 100%; height: 100%">
+                            <img class="art-image art-fill" alt="" src="assets/feature-notes-mobile.svg">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section music" aria-labelledby="music-title">
+        <div class="section-copy">
+          <h2 id="music-title">Музыка  объединяет больше,<br> чем кажется</h2>
+          <p>Находи единомышленников получай персональные и живые рекомендации <br class="mobile-break">в реальном времени</p>
+        </div>
+        <div class="artwork artwork--desktop" aria-hidden="true">
+          <div class="art-layer sound-wave sound-wave-front" style="height: calc(108 * var(--u)); left: calc(50% + calc(0.5 * var(--u))); top: calc(326 * var(--u)); width: calc(1533 * var(--u)); translate: -50% 0">
+            <img class="art-image art-fill" alt="" src="assets/sound-wave-front.svg">
+          </div>
+          <div class="art-layer sound-wave sound-wave-back" style="height: calc(120 * var(--u)); left: calc(50% - calc(15 * var(--u))); top: calc(286 * var(--u)); width: calc(1502 * var(--u)); translate: -50% 0">
+            <img class="art-image art-fill" alt="" src="assets/sound-wave-back.svg">
+          </div>
+        </div>
+        <div class="artwork artwork--mobile" aria-hidden="true">
+          <div class="art-layer sound-wave sound-wave-front" style="height: calc(24.869 * var(--u)); left: calc(50% + calc(8.5 * var(--u))); top: calc(149.630 * var(--u)); width: calc(353 * var(--u)); translate: -50% 0">
+            <img class="art-image art-fill" alt="" src="assets/sound-wave-front-mobile.svg">
+          </div>
+          <div class="art-layer sound-wave sound-wave-back" style="height: calc(27.632 * var(--u)); left: calc(50% + calc(4.93 * var(--u))); top: calc(140.420 * var(--u)); width: calc(345.862 * var(--u)); translate: -50% 0">
+            <img class="art-image art-fill" alt="" src="assets/sound-wave-back-mobile.svg">
+          </div>
+        </div>
+      </section>
+
+      <section class="section join" aria-labelledby="join-title">
+        <div class="section-copy">
+          <h2 id="join-title">Попробуй настроиться<br>на <span>свою частоту</span></h2>
+          <p>Делись музыкой и делай необычные музыкальные открытия для своего плейлиста</p>
+          <a class="button join-button" href="404.html">Зарегистрироваться</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="school-logo school-logo--desktop">
+        <div class="school-mark" role="img" aria-label="Школа дизайна НИУ ВШЭ">
+          <span class="art-layer" style="inset: 0 0 71.89% 95.23%"><img class="art-image full-size" alt="" src="assets/school-mark.svg"></span>
+          <span class="art-layer" style="inset: 0.9% 6.44% 34.03% 42.6%"><img class="art-image full-size" alt="" src="assets/school-wordmark-end.svg"></span>
+          <span class="art-layer" style="inset: 12.35% 62.26% 44.8% 0"><img class="art-image full-size" alt="" src="assets/school-wordmark-start.svg"></span>
+          <span class="art-layer" style="inset: 84.58% 43.43% -0.01% 0"><img class="art-image full-size" alt="" src="assets/school-caption.svg"></span>
+        </div>
+      </div>
+      <div class="school-logo school-logo--mobile">
+        <div class="school-mark" role="img" aria-label="Школа дизайна НИУ ВШЭ">
+          <span class="art-layer" style="inset: 0 0 71.89% 95.23%"><img class="art-image full-size" alt="" src="assets/school-mark.svg"></span>
+          <span class="art-layer" style="inset: 0.9% 6.44% 34.03% 42.6%"><img class="art-image full-size" alt="" src="assets/school-wordmark-end-mobile.svg"></span>
+          <span class="art-layer" style="inset: 12.35% 62.26% 44.8% 0"><img class="art-image full-size" alt="" src="assets/school-wordmark-start-mobile.svg"></span>
+          <span class="art-layer" style="inset: 84.58% 43.43% -0.01% 0"><img class="art-image full-size" alt="" src="assets/school-caption-mobile.svg"></span>
+        </div>
+      </div>
+      <a class="footer-brand" href="#top">На одной<br>частоте</a>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#about">О сервисе</a>
+        <a href="#features">Возможности</a>
+        <span>Telegram</span>
+        <span>Дзен</span>
+      </nav>
+    </footer>
+  </div>
+
+  <dialog class="compatibility-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Закрыть" data-close-compatibility>×</button>
+    <h2 id="dialog-title">Проверить совместимость</h2>
+    <form class="playlist-form">
+      <label for="playlist-url">Ссылка на плейлист</label>
+      <input id="playlist-url" name="playlist" type="url" inputmode="url"
+             placeholder="https://…" required autofocus>
+      <button class="button" type="submit">Проверить</button>
+    </form>
+    <div class="check-progress" hidden>
+      <p tabindex="-1" data-progress-label>Проверяем совместимость…</p>
+      <progress max="100" value="0" aria-label="Ход проверки совместимости"></progress>
+    </div>
+    <div class="check-result" hidden>
+      <p class="result-score" tabindex="-1">87% совпадения</p>
+      <div class="result-groups">
+        <div>
+          <h3>Жанры</h3>
+          <ul class="result-tags" aria-label="Общие жанры">
+            <li>Поп</li>
+            <li>Инди</li>
+            <li>Рок</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Исполнители</h3>
+          <ul class="result-tags" aria-label="Общие исполнители">
+            <li>Linkin Park</li>
+            <li>Lil Peep</li>
+            <li>Radiohead</li>
+          </ul>
+        </div>
+      </div>
+      <div class="result-actions">
+        <a class="button" href="404.html">Зарегистрироваться</a>
+        <a class="button button-outline" href="404.html">Добавить в друзья</a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
